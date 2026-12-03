@@ -1,0 +1,69 @@
+# secrets / auth
+*.auth
+*.key
+*.pem
+*.pfx
+*.p12
+*.jks
+*.keystore
+*.zip
+*.7z
+*.rar
+
+# executables / binaries / firmware images
+*.exe
+*.dll
+*.bin
+*.img
+*.img4
+*.img3
+*.dtb
+*.dtbo
+*.so
+*.dll
+
+# python cache
+__pycache__/
+*.pyc
+
+# build output
+target/
+**/target/
+build/
+dist/
+.DS_Store
+
+# runtime state / logs / memory dumps
+*.log
+.hb_t5_tried
+.hb3_tried
+da.log
+antumbra.log
+run_*.txt
+brom_*.txt
+*_mem_*.txt
+*.dump
+mrdump*
+
+# local-only
+firmware/
+UNTUK_TEKNISI/
+DA_patched.bin
+.freebuff/
+
+# Ghidra binary databases (keep decompiled .c/.md notes)
+re/da2/da2/ghidra_proj/
+re/da2/da2/ghidra_da1_proj/
+*.gbf
+
+# penumbra runtime payloads are required even though they end in .bin
+!penumbra/core/payloads/*.bin
+
+# local-only artifacts (kept on disk, not pushed)
+backups/
+logs/
+tooling/chimera_search_*.html
+tooling/chimera_models_search_*.html
+tooling/needrom_cn7c_tsm.html
+docs/DA_nothing_list.html
+penumbra/docs/

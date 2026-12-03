@@ -1,0 +1,3 @@
+﻿time	status	source_file_len	pkt	uart_aio	run_log
+2026-12-03 13:00:59	DA_CRASH	7	0x128B	Download host file:ovf.bin | Read host file failed: ovf.bin.	C:\CN7c\mt6878-cn7c\tooling\da_fix\run_heapbait_t5_2026-12-03_13-00-40.txt
+2026-12-03 13:32:08	BROM_AUTH_FAIL - DAA signature ditolak (0x7024)			Download host file:ovf.bin | Read host file failed: ovf.bin.	C:\CN7c\mt6878-cn7c\tooling\da_fix\run_heapbait_t5_2026-12-03_13-31-58.txt

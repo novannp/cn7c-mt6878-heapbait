@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<flash-mode>
+    <project>cn7c_h788</project>
+    <dagent>DA_BR.bin</dagent>
+    <scatter>../MT6878_Android_scatter.xml</scatter>
+    <build_version>alps-mp-u0.mp1.rc-V12.74_reallytek.u0mp1rc.k6989v1.64_P4</build_version>
+    <build_time>2026-04-30 14:09:21</build_time>
+    <version>1.0</version>
+    <contact>Shuai.Zhang</contact>
+    <phone_tracking_en>Y</phone_tracking_en>
+    <security_version>3.0</security_version>
+    <key_version>V5</key_version>
+    <efuse_enable>yes</efuse_enable>
+    <tran_auth_version>V1</tran_auth_version>
+</flash-mode>

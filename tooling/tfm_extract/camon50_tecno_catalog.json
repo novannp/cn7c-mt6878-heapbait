@@ -1,0 +1,2026 @@
+[
+  [
+    "ShallowReactive",
+    1
+  ],
+  {
+    "data": 2,
+    "state": 5,
+    "once": 15,
+    "_errors": 16,
+    "serverRendered": 4,
+    "path": 18,
+    "pinia": 19
+  },
+  [
+    "ShallowReactive",
+    3
+  ],
+  {
+    "public-supported-models": 4
+  },
+  true,
+  [
+    "Reactive",
+    6
+  ],
+  {
+    "$ssite-config": 7
+  },
+  {
+    "_priority": 8,
+    "env": 12,
+    "name": 13,
+    "url": 14
+  },
+  {
+    "name": 9,
+    "env": 10,
+    "url": 11
+  },
+  -10,
+  -15,
+  0,
+  "production",
+  "FlashNest-Web",
+  "https://beta.tfmtool.com",
+  [
+    "Set"
+  ],
+  [
+    "ShallowReactive",
+    17
+  ],
+  {
+    "layout-server-status": -1,
+    "public-supported-models": -1
+  },
+  "/supported-models?q=camon+50&brand=tecno",
+  [
+    "Reactive",
+    20
+  ],
+  {
+    "auth": 21,
+    "server-status": 24,
+    "model": 27,
+    "brand": 171,
+    "error": 571
+  },
+  {
+    "authUser": 22,
+    "profile": 22,
+    "isAuthCalled": 23,
+    "emailVerificationRequired": 23
+  },
+  null,
+  false,
+  {
+    "rows": 25,
+    "types": 26,
+    "isLoading": 23,
+    "isLoadingTypes": 23,
+    "preselectCompany": 22
+  },
+  [],
+  [],
+  {
+    "models": 28,
+    "meta": 163,
+    "filters": 167,
+    "isLoading": 23
+  },
+  [
+    29,
+    95,
+    129
+  ],
+  {
+    "id": 30,
+    "title": 31,
+    "brand": 32,
+    "module": 59,
+    "features": 77
+  },
+  "69fa3abe0bacb4dd780a8bcb",
+  "Camon 50",
+  {
+    "title": 33,
+    "icon": 34
+  },
+  "Tecno",
+  {
+    "title": 33,
+    "url": 35,
+    "states": 36
+  },
+  "https://storage.tfmtool.com/icons/2026/03/30/1774868765_69ca591d8efd2/213cc084-e6be-461d-b274-af47284fffce.svg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=tfmtool-storage-service%40tfmtool-prod.iam.gserviceaccount.com%2F20261201%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261201T112937Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=2116d60bf54bd87f378fc41053cfe36e96c8ea950c30a5048f5b70211e593952cf8207f47a2a67af1cfde25a37798361585f9173b12522ff05712bc2fc683b9a4111201fb86ab85ec8a5c404321ce3fdb2fc5c9e10c0a00d1a6e3217b97bb7c16589b59ebfee46351f2651aa7aeca56995c12ba3e8b10217f7797afa8dad5cfeb31e003dbd0215440f9ff7b0be8af38a008eac7db30f8a871de634cfd6733f6e144d2e725c3c19731fd66107a1c3cda2b6b7540c6e8d30be53687acd37d21770e9aecc247aced636ce40c5f5da9ddfccec40dc6ea19dd2c9357c4932b853d09ce761779eae05464a4cbd70d2eb6ddbda34954c89b08e2774f4272fc5850f88f0",
+  [
+    37,
+    46,
+    52
+  ],
+  {
+    "name": 38,
+    "theme_colors": 39
+  },
+  "active_press",
+  [
+    40,
+    43
+  ],
+  {
+    "theme": 41,
+    "color": 42
+  },
+  "dark",
+  "#E12323",
+  {
+    "theme": 44,
+    "color": 45
+  },
+  "light",
+  "#308D7D",
+  {
+    "name": 47,
+    "theme_colors": 48
+  },
+  "focus",
+  [
+    49,
+    51
+  ],
+  {
+    "theme": 41,
+    "color": 50
+  },
+  "#000000",
+  {
+    "theme": 44,
+    "color": 50
+  },
+  {
+    "name": 53,
+    "theme_colors": 54
+  },
+  "success",
+  [
+    55,
+    57
+  ],
+  {
+    "theme": 41,
+    "color": 56
+  },
+  "#3BB06D",
+  {
+    "theme": 44,
+    "color": 58
+  },
+  "#0000FF",
+  {
+    "title": 60,
+    "icon": 61
+  },
+  "Mediatek Module",
+  {
+    "title": 62,
+    "url": 63,
+    "states": 64
+  },
+  "Mediatek",
+  "https://storage.tfmtool.com/icons/2026/03/29/1774771331_69c8dc8396ca6/dd9bb24f-15cb-458f-9df7-08cd3346679a.svg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=tfmtool-storage-service%40tfmtool-prod.iam.gserviceaccount.com%2F20261201%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261201T112937Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=53b8bfbc312f8235be7e51e58005e4d632846744fe15975b712c4ccd3ebaef5edf52911c8c4e13a542079c15140f0fd247d00e5f1a6e33ed610fc72e2e9d841231bc725b027dd8741736726b7cd10ae41bf2cf609ba24f12d51ee268cac4f4c2e0fd73e3ff0f875b5a8308692d0067a39ddb4b4ab10ae5215537df136de6d3a780dbe5b44404644e8c16c0aab5a4aea9f83f44dc4d7074b6287293c69ac953b7c87912e7889c3c881def251725e33ec4ca3e9b5d541a8556a8793b861fdcf336b7951efb311e7a48cc4b1d2d6da522adb480986682db8daa3ac8110132493c0177aee08845321b3b123a1cc8624baddcd9b5be7417460ce152291f2fdd77cad4",
+  [
+    65,
+    69,
+    73
+  ],
+  {
+    "name": 38,
+    "theme_colors": 66
+  },
+  [
+    67,
+    68
+  ],
+  {
+    "theme": 41,
+    "color": 42
+  },
+  {
+    "theme": 44,
+    "color": 45
+  },
+  {
+    "name": 47,
+    "theme_colors": 70
+  },
+  [
+    71,
+    72
+  ],
+  {
+    "theme": 41,
+    "color": 50
+  },
+  {
+    "theme": 44,
+    "color": 50
+  },
+  {
+    "name": 53,
+    "theme_colors": 74
+  },
+  [
+    75,
+    76
+  ],
+  {
+    "theme": 41,
+    "color": 56
+  },
+  {
+    "theme": 44,
+    "color": 58
+  },
+  [
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94
+  ],
+  "Flash Firmware",
+  "Factory Reset With FRP",
+  "Reset FRP",
+  "Read Information",
+  "Fastboot Reboot",
+  "Load Partition",
+  "Fastboot ReadInfo",
+  "Fastboot Set Active Slot",
+  "Read Information (META)",
+  "Factory Reset (T-META)",
+  "Reset FRP (T-META)",
+  "Factory Reset With FRP (T-META)",
+  "Anti-Crack Repair (T-META)",
+  "PayJoy Repair (T-META)",
+  "Security Plugin Repair (T-META)",
+  "ADB Read Info",
+  "Read Active Slot",
+  {
+    "id": 96,
+    "title": 97,
+    "brand": 98,
+    "module": 113,
+    "features": 128
+  },
+  "69f8c14d631c6f573a092c47",
+  "Camon 50 Pro",
+  {
+    "title": 33,
+    "icon": 99
+  },
+  {
+    "title": 33,
+    "url": 35,
+    "states": 100
+  },
+  [
+    101,
+    105,
+    109
+  ],
+  {
+    "name": 38,
+    "theme_colors": 102
+  },
+  [
+    103,
+    104
+  ],
+  {
+    "theme": 41,
+    "color": 42
+  },
+  {
+    "theme": 44,
+    "color": 45
+  },
+  {
+    "name": 47,
+    "theme_colors": 106
+  },
+  [
+    107,
+    108
+  ],
+  {
+    "theme": 41,
+    "color": 50
+  },
+  {
+    "theme": 44,
+    "color": 50
+  },
+  {
+    "name": 53,
+    "theme_colors": 110
+  },
+  [
+    111,
+    112
+  ],
+  {
+    "theme": 41,
+    "color": 56
+  },
+  {
+    "theme": 44,
+    "color": 58
+  },
+  {
+    "title": 60,
+    "icon": 114
+  },
+  {
+    "title": 62,
+    "url": 63,
+    "states": 115
+  },
+  [
+    116,
+    120,
+    124
+  ],
+  {
+    "name": 38,
+    "theme_colors": 117
+  },
+  [
+    118,
+    119
+  ],
+  {
+    "theme": 41,
+    "color": 42
+  },
+  {
+    "theme": 44,
+    "color": 45
+  },
+  {
+    "name": 47,
+    "theme_colors": 121
+  },
+  [
+    122,
+    123
+  ],
+  {
+    "theme": 41,
+    "color": 50
+  },
+  {
+    "theme": 44,
+    "color": 50
+  },
+  {
+    "name": 53,
+    "theme_colors": 125
+  },
+  [
+    126,
+    127
+  ],
+  {
+    "theme": 41,
+    "color": 56
+  },
+  {
+    "theme": 44,
+    "color": 58
+  },
+  [
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94
+  ],
+  {
+    "id": 130,
+    "title": 131,
+    "brand": 132,
+    "module": 147,
+    "features": 162
+  },
+  "69f8c13a196055be0209b5b3",
+  "Camon 50 Ultra",
+  {
+    "title": 33,
+    "icon": 133
+  },
+  {
+    "title": 33,
+    "url": 35,
+    "states": 134
+  },
+  [
+    135,
+    139,
+    143
+  ],
+  {
+    "name": 38,
+    "theme_colors": 136
+  },
+  [
+    137,
+    138
+  ],
+  {
+    "theme": 41,
+    "color": 42
+  },
+  {
+    "theme": 44,
+    "color": 45
+  },
+  {
+    "name": 47,
+    "theme_colors": 140
+  },
+  [
+    141,
+    142
+  ],
+  {
+    "theme": 41,
+    "color": 50
+  },
+  {
+    "theme": 44,
+    "color": 50
+  },
+  {
+    "name": 53,
+    "theme_colors": 144
+  },
+  [
+    145,
+    146
+  ],
+  {
+    "theme": 41,
+    "color": 56
+  },
+  {
+    "theme": 44,
+    "color": 58
+  },
+  {
+    "title": 60,
+    "icon": 148
+  },
+  {
+    "title": 62,
+    "url": 63,
+    "states": 149
+  },
+  [
+    150,
+    154,
+    158
+  ],
+  {
+    "name": 38,
+    "theme_colors": 151
+  },
+  [
+    152,
+    153
+  ],
+  {
+    "theme": 41,
+    "color": 42
+  },
+  {
+    "theme": 44,
+    "color": 45
+  },
+  {
+    "name": 47,
+    "theme_colors": 155
+  },
+  [
+    156,
+    157
+  ],
+  {
+    "theme": 41,
+    "color": 50
+  },
+  {
+    "theme": 44,
+    "color": 50
+  },
+  {
+    "name": 53,
+    "theme_colors": 159
+  },
+  [
+    160,
+    161
+  ],
+  {
+    "theme": 41,
+    "color": 56
+  },
+  {
+    "theme": 44,
+    "color": 58
+  },
+  [
+    78,
+    79,
+    80,
+    81,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92
+  ],
+  {
+    "current_page": 164,
+    "from": 164,
+    "last_page": 164,
+    "per_page": 165,
+    "to": 166,
+    "total": 166
+  },
+  1,
+  12,
+  3,
+  {
+    "brand_ids": 168,
+    "search": 170,
+    "page": 164,
+    "per_page": 165
+  },
+  [
+    169
+  ],
+  4,
+  "camon 50",
+  {
+    "brands": 172,
+    "isLoading": 23
+  },
+  [
+    173,
+    193,
+    213,
+    232,
+    236,
+    255,
+    275,
+    295,
+    315,
+    335,
+    355,
+    375,
+    395,
+    415,
+    434,
+    454,
+    474,
+    491,
+    511,
+    531,
+    551
+  ],
+  {
+    "id": 174,
+    "name": 175,
+    "description": 176,
+    "icon": 177
+  },
+  23,
+  "alcatel",
+  "Alcatel devices",
+  {
+    "title": 178,
+    "url": 179,
+    "states": 180
+  },
+  "Alcatel",
+  "https://storage.tfmtool.com/icons/2026/10/10/1791666794_6acaaa6aa18ba/176e3ebf-3c0b-4fab-b118-297e2b04a014.svg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=tfmtool-storage-service%40tfmtool-prod.iam.gserviceaccount.com%2F20261201%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261201T112937Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=1ad314a2eac4c7ff6414e9c43f4f54599df2db4bf3429636a23e7b57060f350f94bbd953561e9820f9ffd4d9062e2cc2e2f41a773b6e00c7aec6c8d0898978758e4637e84b4dcd2f2c10dad933830de3db8228f6710d63a18ac0765541d19560c371bca8a7125553c92530954126b1c6cba483cf2fcd9ec173524c36d28f14685555f3c704e3b63fe3c8f3a453ebb2dc4b5d9f0300a8a03b3bc854da6f7cb2b12eb1ad83986881f397bc1f61240c0f7c648059c5674141bac5ee0c05c2e2ddc73bcd8fae4d148d424d29519a3c30256ee35c23b052f8f0d8c244dbf5965a50e76294b4443b7e809fca9724bf2ed94964591e94b911740e5bbfa911265bfdac9d",
+  [
+    181,
+    185,
+    189
+  ],
+  {
+    "name": 38,
+    "theme_colors": 182
+  },
+  [
+    183,
+    184
+  ],
+  {
+    "theme": 41,
+    "color": 42
+  },
+  {
+    "theme": 44,
+    "color": 45
+  },
+  {
+    "name": 47,
+    "theme_colors": 186
+  },
+  [
+    187,
+    188
+  ],
+  {
+    "theme": 41,
+    "color": 50
+  },
+  {
+    "theme": 44,
+    "color": 50
+  },
+  {
+    "name": 53,
+    "theme_colors": 190
+  },
+  [
+    191,
+    192
+  ],
+  {
+    "theme": 41,
+    "color": 56
+  },
+  {
+    "theme": 44,
+    "color": 58
+  },
+  {
+    "id": 194,
+    "name": 195,
+    "description": 196,
+    "icon": 197
+  },
+  24,
+  "gionee",
+  "Gionee devices",
+  {
+    "title": 198,
+    "url": 199,
+    "states": 200
+  },
+  "Gionee",
+  "https://storage.tfmtool.com/icons/2026/10/10/1791666939_6acaaafbdb8ae/de6f95e4-2896-4fe1-8b5b-d0c494d247a4.svg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=tfmtool-storage-service%40tfmtool-prod.iam.gserviceaccount.com%2F20261201%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261201T112937Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=54adedbaa63f1e60b060ea11b8dc3e2c315a3fab85dc9eb868af1d314c1cd21bc7d8871a8e99a78ce75d814c27a6e9c5ade7ab0f44a3c4aac7072fe5d5d0f8e686fe827bf0cfeefcc9a898a77562e4cd4e0003251ad8721f24c66772b1a18b34f358402b5ade81cf6cbea1f2aaa8391058723abc32450b6a15bf4fe8715f409c69bd92e6f9cd6f038411e6081cfea75352fae2c61774b58ff356cec375e5d436878ae86a8a61eda543e886ca1bf9808f7d625d4fa8a3ffa62687b35a53740aa76c938b29e96f2c0192c9dc5d7d6e8d743bc0076b439b16e3705821b1b304eef0153367133e1aca024240a2912e79ba0a6693808415b41819e49149cf14eea145",
+  [
+    201,
+    205,
+    209
+  ],
+  {
+    "name": 38,
+    "theme_colors": 202
+  },
+  [
+    203,
+    204
+  ],
+  {
+    "theme": 41,
+    "color": 42
+  },
+  {
+    "theme": 44,
+    "color": 45
+  },
+  {
+    "name": 47,
+    "theme_colors": 206
+  },
+  [
+    207,
+    208
+  ],
+  {
+    "theme": 41,
+    "color": 50
+  },
+  {
+    "theme": 44,
+    "color": 50
+  },
+  {
+    "name": 53,
+    "theme_colors": 210
+  },
+  [
+    211,
+    212
+  ],
+  {
+    "theme": 41,
+    "color": 56
+  },
+  {
+    "theme": 44,
+    "color": 58
+  },
+  {
+    "id": 214,
+    "name": 215,
+    "description": 216,
+    "icon": 217
+  },
+  5,
+  "infinix",
+  "The Future is Now",
+  {
+    "title": 215,
+    "url": 218,
+    "states": 219
+  },
+  "https://storage.tfmtool.com/icons/2026/04/25/1777118549_69ecad55ab79b/57407a85-8672-4226-ba65-74430e9f70b6.svg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=tfmtool-storage-service%40tfmtool-prod.iam.gserviceaccount.com%2F20261201%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261201T112937Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=50397ee3570dc86a7c7ecfc4cad3cfdef971d389bc5876a32af53b91b3b063d9dcadc09062fb1b2c407bb336e81cecc4741ef57d2b3bdff8ad23a8d6ae00e565be3751da61ccfdc5e3c03d38ea8058411d8da8adf5c2408b79dcb1df3839bfb1abe0b6d3d565d6f93a429b07045184fbea5f9131ded8dc57ba18f4626e28c4efc7cd7d93ac3fb1857ec98ba9d855e3ac22fc88a8f4c23c51d24fb296b6af9ed53733644034179a7e214f2f21e21797b56f278c611833177991176daa45720aa95eb173d7da3eba0052c017c56118f55004c7105727ce49d8a8f63bc20f62a90a212ff550b49890160f3f626f5b57b557b3632bc1679e48ed450dca6eaf327315",
+  [
+    220,
+    224,
+    228
+  ],
+  {
+    "name": 38,
+    "theme_colors": 221
+  },
+  [
+    222,
+    223
+  ],
+  {
+    "theme": 41,
+    "color": 42
+  },
+  {
+    "theme": 44,
+    "color": 45
+  },
+  {
+    "name": 47,
+    "theme_colors": 225
+  },
+  [
+    226,
+    227
+  ],
+  {
+    "theme": 41,
+    "color": 50
+  },
+  {
+    "theme": 44,
+    "color": 50
+  },
+  {
+    "name": 53,
+    "theme_colors": 229
+  },
+  [
+    230,
+    231
+  ],
+  {
+    "theme": 41,
+    "color": 56
+  },
+  {
+    "theme": 44,
+    "color": 58
+  },
+  {
+    "id": 233,
+    "name": 234,
+    "description": 235,
+    "icon": 22
+  },
+  7,
+  "iqoo",
+  "I Quest On & On",
+  {
+    "id": 237,
+    "name": 238,
+    "description": 239,
+    "icon": 240
+  },
+  10,
+  "itel",
+  "\"Enjoy Better Life\"",
+  {
+    "title": 238,
+    "url": 241,
+    "states": 242
+  },
+  "https://storage.tfmtool.com/icons/2026/05/08/1778271010_69fe43222d07b/da67c96a-735a-4852-b574-267a26461274.svg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=tfmtool-storage-service%40tfmtool-prod.iam.gserviceaccount.com%2F20261201%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261201T112937Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=2dd086b56b0f7f31dbd8a5661582b5360d0dc7043dd47855c8006bd585356d6315643adb8bbe7af562a797c24910ee9301ae9c2ee2ba60c6db71120fa22a7fe6df861e0baa97e4057444ee5cb66d131ffbb8203de9e8c00f7fb679a59cba21352931b468e2ff154c8c2fd9de7432acff56d78263878b53496ec3221b5d23ed165e9025c89668640256b2aa9fb1d79c25a605e53ca708680680a617ef080f4ea4553466933e67fe8e5d76b16172342bacab8229bf852f176c5088467cf65b945aa1992d9c305492f17b7c4b54d075264e6b8bf09c47d26672f3c8698b860ad6a6723989884fc6559f1cf67b30ceb821b76ec003f7ae6fa51b07c3de1cdfd31cb2",
+  [
+    243,
+    247,
+    251
+  ],
+  {
+    "name": 38,
+    "theme_colors": 244
+  },
+  [
+    245,
+    246
+  ],
+  {
+    "theme": 41,
+    "color": 42
+  },
+  {
+    "theme": 44,
+    "color": 45
+  },
+  {
+    "name": 47,
+    "theme_colors": 248
+  },
+  [
+    249,
+    250
+  ],
+  {
+    "theme": 41,
+    "color": 50
+  },
+  {
+    "theme": 44,
+    "color": 50
+  },
+  {
+    "name": 53,
+    "theme_colors": 252
+  },
+  [
+    253,
+    254
+  ],
+  {
+    "theme": 41,
+    "color": 56
+  },
+  {
+    "theme": 44,
+    "color": 58
+  },
+  {
+    "id": 256,
+    "name": 257,
+    "description": 258,
+    "icon": 259
+  },
+  21,
+  "lava",
+  "Lava devices",
+  {
+    "title": 260,
+    "url": 261,
+    "states": 262
+  },
+  "Lava",
+  "https://storage.tfmtool.com/icons/2026/10/10/1791666640_6acaa9d0da26b/4e2fce1e-65d9-495f-b77a-0dfa70cce20c.svg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=tfmtool-storage-service%40tfmtool-prod.iam.gserviceaccount.com%2F20261201%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261201T112937Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=63b0f20e6179dc4e5c4c957529db4ee492658dd798599a2475aa7c38dd61633ea8f51e8aaa5f47334b3f9e0cbfd6eb41f97ce4b670525ddb79c15c380229fcb5abb2a8bcd7109038360c6f57d288d0aa07f804df25fe412b3e7124684e50123428d2a2496f29d87d86e8d91047cf5f8fff3ab52d838375e11a254e1712f64b99a3e0c8eed4cf645e7036447885b6b38e56d67e4ed53e589b1bbcaf3c75f168c3aa84fc4b7d08da3a84107070e8a87dcefd7274d0b908e3113ed3ec7fe381eb68efa379f0abc6c5d22bf2682fcc441479f1d7b2bad44334580a13402a89fff31db3815ce083a144eb2cd76c9e29cea9b06b8d5c68d5d662d3f101597e59390558",
+  [
+    263,
+    267,
+    271
+  ],
+  {
+    "name": 38,
+    "theme_colors": 264
+  },
+  [
+    265,
+    266
+  ],
+  {
+    "theme": 41,
+    "color": 42
+  },
+  {
+    "theme": 44,
+    "color": 45
+  },
+  {
+    "name": 47,
+    "theme_colors": 268
+  },
+  [
+    269,
+    270
+  ],
+  {
+    "theme": 41,
+    "color": 50
+  },
+  {
+    "theme": 44,
+    "color": 50
+  },
+  {
+    "name": 53,
+    "theme_colors": 272
+  },
+  [
+    273,
+    274
+  ],
+  {
+    "theme": 41,
+    "color": 56
+  },
+  {
+    "theme": 44,
+    "color": 58
+  },
+  {
+    "id": 276,
+    "name": 277,
+    "description": 278,
+    "icon": 279
+  },
+  25,
+  "lenovo",
+  "Lenovo devices",
+  {
+    "title": 280,
+    "url": 281,
+    "states": 282
+  },
+  "Lenovo",
+  "https://storage.tfmtool.com/icons/2026/10/10/1791667002_6acaab3a2a609/171c5f12-6b87-4359-81e8-895f695803c2.svg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=tfmtool-storage-service%40tfmtool-prod.iam.gserviceaccount.com%2F20261201%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261201T112937Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=3d9e910bd02f15b1c7e02edaee87ef5d93bd3d8406c8619209d2dafbd3eb9af33b574d19d6b3ba6ce8e2bd80c268d51ab5687a16b2d3663f59f1663961867ec3227a5b1a47bd3e6c21907a8f3fd4afa29598602b99bda35ecceb26823b460cb2c7128a2de0f94f62c45058739cea3df71d92a9e0c5d606a32cb56b18b0d771b29304a687036366a98c152d5840bf8b510ca8d0cc7fa6866de0b74f1c2b38ab856b10e8378dfec75184fa0fb38e6dbe2db9a997fe88128b21a1a2734c479f59d1ce3ef8eab56259c21863662b3490ea07363d71bb125a62809c680729e3b623838dc2ce509e393f7cf668d24b30f97778b1ddfd1b7dcce8336b371f8277305838",
+  [
+    283,
+    287,
+    291
+  ],
+  {
+    "name": 38,
+    "theme_colors": 284
+  },
+  [
+    285,
+    286
+  ],
+  {
+    "theme": 41,
+    "color": 42
+  },
+  {
+    "theme": 44,
+    "color": 45
+  },
+  {
+    "name": 47,
+    "theme_colors": 288
+  },
+  [
+    289,
+    290
+  ],
+  {
+    "theme": 41,
+    "color": 50
+  },
+  {
+    "theme": 44,
+    "color": 50
+  },
+  {
+    "name": 53,
+    "theme_colors": 292
+  },
+  [
+    293,
+    294
+  ],
+  {
+    "theme": 41,
+    "color": 56
+  },
+  {
+    "theme": 44,
+    "color": 58
+  },
+  {
+    "id": 296,
+    "name": 297,
+    "description": 298,
+    "icon": 299
+  },
+  20,
+  "meizu",
+  "Meizu devices",
+  {
+    "title": 300,
+    "url": 301,
+    "states": 302
+  },
+  "Meizu",
+  "https://storage.tfmtool.com/icons/2026/10/10/1791666519_6acaa95728638/c5991415-b6a0-4a45-ade6-054629f068eb.svg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=tfmtool-storage-service%40tfmtool-prod.iam.gserviceaccount.com%2F20261201%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261201T112937Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=5fbd515b4efbe69c24d8a2d0ad25984bc2e95ad24559e93dc426d20679d371e6da4c06262b901972344669d82c80bf908ab5992f018af33fcbb603f1540d17f598f6f62095fe21e33c62da682236f8cdf17db11c76e7ee9c127d08904fe2033c7eeb2a26729b082c501823694045f86c789b82d03db634ce3227b920e3f128613e89286ad0a8225d8dcbcb3b67e6830fcb0ecb794c481ff85ffe34056c586031f57491e220e28e7f37647c6c30b82cfe3f838e9690f9d113a24c8ddd7714a57821ec2a3b29e1b9ece011f0200d4ac03d6c109cdcdc572a242fdee3c00e0a30de4f42d9abfebddcd3bd828c13d632cfb44f5f25d636c25424ac81dc40d1624df4",
+  [
+    303,
+    307,
+    311
+  ],
+  {
+    "name": 38,
+    "theme_colors": 304
+  },
+  [
+    305,
+    306
+  ],
+  {
+    "theme": 41,
+    "color": 42
+  },
+  {
+    "theme": 44,
+    "color": 45
+  },
+  {
+    "name": 47,
+    "theme_colors": 308
+  },
+  [
+    309,
+    310
+  ],
+  {
+    "theme": 41,
+    "color": 50
+  },
+  {
+    "theme": 44,
+    "color": 50
+  },
+  {
+    "name": 53,
+    "theme_colors": 312
+  },
+  [
+    313,
+    314
+  ],
+  {
+    "theme": 41,
+    "color": 56
+  },
+  {
+    "theme": 44,
+    "color": 58
+  },
+  {
+    "id": 316,
+    "name": 317,
+    "description": 318,
+    "icon": 319
+  },
+  16,
+  "motorola",
+  "Motorola devices",
+  {
+    "title": 320,
+    "url": 321,
+    "states": 322
+  },
+  "Motorola",
+  "https://storage.tfmtool.com/icons/2026/10/10/1791665970_6acaa7327d0a0/e2f691c2-0a9d-402f-aed7-49d8beb43c8a.svg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=tfmtool-storage-service%40tfmtool-prod.iam.gserviceaccount.com%2F20261201%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261201T112937Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=bab9bbb5a8d4a58b1d220d06a030a44ead7fadf3e9e58cb31ec4f6f4b5e4b668a8fe6ac43321115bbc78727662adc4fa397ed11e65bd60af06ea47d93b6966430aec6c67170b480c8ec196c9cbb80833f90966d2e44ef0fd4e353bb8c1d79d82076012b79f9f66e305c84daf30d421c6c68345d00764e9992e9ac9a70306ec10cf8618ba7e2ccc4c2c4551a488c00b5583b874559348e80c080fc990d516e3ec93e7cda6610bd9422d7ea335dca6e7bb2d9e68905ad5969d0808affedb7742791114d4c14846d5024f2297195765b2caf7f8dd3c44461cc0701226290fad325e1d410c7f75746f6ed27e2c45d0fd03ac4f8f62449d7e36e2a71150f749caae57",
+  [
+    323,
+    327,
+    331
+  ],
+  {
+    "name": 38,
+    "theme_colors": 324
+  },
+  [
+    325,
+    326
+  ],
+  {
+    "theme": 41,
+    "color": 42
+  },
+  {
+    "theme": 44,
+    "color": 45
+  },
+  {
+    "name": 47,
+    "theme_colors": 328
+  },
+  [
+    329,
+    330
+  ],
+  {
+    "theme": 41,
+    "color": 50
+  },
+  {
+    "theme": 44,
+    "color": 50
+  },
+  {
+    "name": 53,
+    "theme_colors": 332
+  },
+  [
+    333,
+    334
+  ],
+  {
+    "theme": 41,
+    "color": 56
+  },
+  {
+    "theme": 44,
+    "color": 58
+  },
+  {
+    "id": 336,
+    "name": 337,
+    "description": 338,
+    "icon": 339
+  },
+  15,
+  "nokia",
+  "Nokia (HMD) devices",
+  {
+    "title": 340,
+    "url": 341,
+    "states": 342
+  },
+  "Nokia",
+  "https://storage.tfmtool.com/icons/2026/10/10/1791665672_6acaa608dbe2e/7e16af8e-2f3e-448c-845d-57596bdb91a3.svg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=tfmtool-storage-service%40tfmtool-prod.iam.gserviceaccount.com%2F20261201%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261201T112937Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=4c18a4972604274bab367b8cf3bed9ec49d62323c397f08b0e0c5d73b634130d0191fb6ba4a051722f5d87b63f7833690a93ba5b270e7241031b00602e75040046cd2bd3e701e5df96941f36f417f629649229e5bf44b2077b11e188171c5befdcfb1267c8efd87c2e11d8051f0c116fb6eb20552905a839ff333f37931bcb37be404aebb6dc1c9f0ffd0db96554ff8f628e053200b9a26243c23b07b58c966300668905d485ff4175b919b18342b065e4a962974a6fdea066d2390d027a978d9e1c18c3ec017b39aa1c954a9603a0fb88fc5d41f1f375220657cb2bc6dce7c2e1b31419b923fd045429d9ee7856c7102fcb1515dd24b01c9491dc0db82e4aec",
+  [
+    343,
+    347,
+    351
+  ],
+  {
+    "name": 38,
+    "theme_colors": 344
+  },
+  [
+    345,
+    346
+  ],
+  {
+    "theme": 41,
+    "color": 42
+  },
+  {
+    "theme": 44,
+    "color": 45
+  },
+  {
+    "name": 47,
+    "theme_colors": 348
+  },
+  [
+    349,
+    350
+  ],
+  {
+    "theme": 41,
+    "color": 50
+  },
+  {
+    "theme": 44,
+    "color": 50
+  },
+  {
+    "name": 53,
+    "theme_colors": 352
+  },
+  [
+    353,
+    354
+  ],
+  {
+    "theme": 41,
+    "color": 56
+  },
+  {
+    "theme": 44,
+    "color": 58
+  },
+  {
+    "id": 356,
+    "name": 357,
+    "description": 358,
+    "icon": 359
+  },
+  9,
+  "oneplus",
+  "\"Never Settle\"",
+  {
+    "title": 360,
+    "url": 361,
+    "states": 362
+  },
+  "Oneplus",
+  "https://storage.tfmtool.com/icons/2026/05/04/1777919150_69f8e4ae03646/03955c74-ce4e-4ae6-886c-f9ad0cb18a71.svg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=tfmtool-storage-service%40tfmtool-prod.iam.gserviceaccount.com%2F20261201%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261201T112937Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=b7c25a41c76af17a5722c4ae1fb0a452f6181389f85493f0f74eccfc18fde8dcf9d4592852b3acdc5768066a94389750b05ae2b272a2b4f877ebe6b53a2f4a18cf2d58a8fba2f8975735c8a281a7b1abae733dfbc0bc41f13caa461f2d4acd28d3bc4c0cf32f0250fb1b5cb96826c6bea75b29ba5825bfee0b6e5b335e6b5076f30ba621a755a57b8786806fadffbba4a19c5e163c7ca9d7ec645bdc2dbd6a4d81c18302c18bf42ba3a05875f1868ed2c694ef8ee18eee6bbc2cd10b98671f644bdf95306ee000bb0a88fae745b26595925c67857510b0a0107c4924340981cbf41e294995abc3c94afa29929bd488281f49f8761f269f6dabbf177c4fae72df",
+  [
+    363,
+    367,
+    371
+  ],
+  {
+    "name": 38,
+    "theme_colors": 364
+  },
+  [
+    365,
+    366
+  ],
+  {
+    "theme": 41,
+    "color": 42
+  },
+  {
+    "theme": 44,
+    "color": 45
+  },
+  {
+    "name": 47,
+    "theme_colors": 368
+  },
+  [
+    369,
+    370
+  ],
+  {
+    "theme": 41,
+    "color": 50
+  },
+  {
+    "theme": 44,
+    "color": 50
+  },
+  {
+    "name": 53,
+    "theme_colors": 372
+  },
+  [
+    373,
+    374
+  ],
+  {
+    "theme": 41,
+    "color": 56
+  },
+  {
+    "theme": 44,
+    "color": 58
+  },
+  {
+    "id": 376,
+    "name": 377,
+    "description": 378,
+    "icon": 379
+  },
+  8,
+  "oppo",
+  "\"Make Your Moment\"",
+  {
+    "title": 380,
+    "url": 381,
+    "states": 382
+  },
+  "Oppo",
+  "https://storage.tfmtool.com/icons/2026/05/04/1777919418_69f8e5ba07644/381e74cb-f09b-4502-af4d-fbac69174724.svg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=tfmtool-storage-service%40tfmtool-prod.iam.gserviceaccount.com%2F20261201%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261201T112937Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=8abdbce9545631d1a33d6eb2fcaa5044ce8ba045de445f97e8d6395e2d8a98910ae0217ffff96e583fc6fb95c213d1560253e18acd92812916efc2fee822550dee9b6541651ff6ab7da6a5a02c9c53eb6f7d1856a34d9b51493ef6658a8f60e94eec29c46a2b3ff7454dac0aa4df9ba5f228b5118653e85f37af378a7b1627fd9e23b50bf2f6848a343502b93979a1340f2c8ab75b6173974d2c80dd6733179093236ea38483e58bc712f338c8b4a30cb822963a6edc51fe00f826e21c3606c643bbb177aeb263b72aef7f68d3e8451d7f0ad78d0b19613c10b4dd816d532ba4ab76515b887571beb57927b177cca2e813be2ef2087caccebcb90be03da5662d",
+  [
+    383,
+    387,
+    391
+  ],
+  {
+    "name": 38,
+    "theme_colors": 384
+  },
+  [
+    385,
+    386
+  ],
+  {
+    "theme": 41,
+    "color": 42
+  },
+  {
+    "theme": 44,
+    "color": 45
+  },
+  {
+    "name": 47,
+    "theme_colors": 388
+  },
+  [
+    389,
+    390
+  ],
+  {
+    "theme": 41,
+    "color": 50
+  },
+  {
+    "theme": 44,
+    "color": 50
+  },
+  {
+    "name": 53,
+    "theme_colors": 392
+  },
+  [
+    393,
+    394
+  ],
+  {
+    "theme": 41,
+    "color": 56
+  },
+  {
+    "theme": 44,
+    "color": 58
+  },
+  {
+    "id": 396,
+    "name": 397,
+    "description": 398,
+    "icon": 399
+  },
+  18,
+  "philips",
+  "Philips devices",
+  {
+    "title": 400,
+    "url": 401,
+    "states": 402
+  },
+  "Philips",
+  "https://storage.tfmtool.com/icons/2026/10/10/1791666328_6acaa8982b328/b96229a6-94db-46c3-800e-de6bcc60b748.svg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=tfmtool-storage-service%40tfmtool-prod.iam.gserviceaccount.com%2F20261201%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261201T112937Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=1b7a1b6bc759df404ed5b62dae5537af2d6346d28f06f09f182b60bd34f0352b9c521a3815e97a462a5d11afa008af96bc8b1d67cf8bac01d74f3c457aa75c39ad573b42dc70a93048edd30a78adf610a98691c11c43bf7b75a787f8ea01fed80f651cd4f14353705abfd7763748e4dfd91c4c3df311e9c3557e868b254e55e5816b41160b4cd82c7a69600c9077917333c0772839b5e6338c77ce141e42d98e3af66f4b0eb3b5cca6416f6a9c76228318ede1efd272eec8d81c7e961f8ec0d203271938985e45ca680312461d065cf9998ce6cb22168d451df282d78f6a654ce5c082d070488e04376e700e5069245e21bf01c217cbd66f79e8e9bb38bcc88d",
+  [
+    403,
+    407,
+    411
+  ],
+  {
+    "name": 38,
+    "theme_colors": 404
+  },
+  [
+    405,
+    406
+  ],
+  {
+    "theme": 41,
+    "color": 42
+  },
+  {
+    "theme": 44,
+    "color": 45
+  },
+  {
+    "name": 47,
+    "theme_colors": 408
+  },
+  [
+    409,
+    410
+  ],
+  {
+    "theme": 41,
+    "color": 50
+  },
+  {
+    "theme": 44,
+    "color": 50
+  },
+  {
+    "name": 53,
+    "theme_colors": 412
+  },
+  [
+    413,
+    414
+  ],
+  {
+    "theme": 41,
+    "color": 56
+  },
+  {
+    "theme": 44,
+    "color": 58
+  },
+  {
+    "id": 166,
+    "name": 416,
+    "description": 417,
+    "icon": 418
+  },
+  "realme",
+  "Make it real",
+  {
+    "title": 419,
+    "url": 420,
+    "states": 421
+  },
+  "Realme",
+  "https://storage.tfmtool.com/icons/2026/03/30/1774868678_69ca58c68befd/1c658569-fb82-422f-a739-1a67498bf754.svg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=tfmtool-storage-service%40tfmtool-prod.iam.gserviceaccount.com%2F20261201%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261201T112937Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=180151ed1df4a1680c32ebb7154d7d101a28de1e4510b5b80a3eca68e463c82726bc4a92358e9d98f1d54c93402c98a91066f5042205ec0a49ada2802b10088a30618cbef6c0f14927cab4ec1a39f2249662e38e46e1d120ca925e6ae459e503029ef8017f1dd2e2222e6d7ebd4a648bfc4658b42b45929ddfb2e1ebc6fda7ad4925ecd0bc15b8c8bed3708156a6deb98af63137a3b2c49b6b8963ce4ac3b68c496666accf537bbce5f3994dea0d86f2cf59b49cbf293b8e1913d00b6b7fe130a7b8988dfc9f917f05ab9933517ade0399bf4df0bb1e7def91ca210312d9e2f250df2d51a12ad33635ed15e3e515185d12322e87eaa9999dc0d8bdb23a2d5e74",
+  [
+    422,
+    426,
+    430
+  ],
+  {
+    "name": 38,
+    "theme_colors": 423
+  },
+  [
+    424,
+    425
+  ],
+  {
+    "theme": 41,
+    "color": 42
+  },
+  {
+    "theme": 44,
+    "color": 45
+  },
+  {
+    "name": 47,
+    "theme_colors": 427
+  },
+  [
+    428,
+    429
+  ],
+  {
+    "theme": 41,
+    "color": 50
+  },
+  {
+    "theme": 44,
+    "color": 50
+  },
+  {
+    "name": 53,
+    "theme_colors": 431
+  },
+  [
+    432,
+    433
+  ],
+  {
+    "theme": 41,
+    "color": 56
+  },
+  {
+    "theme": 44,
+    "color": 58
+  },
+  {
+    "id": 435,
+    "name": 436,
+    "description": 437,
+    "icon": 438
+  },
+  14,
+  "samsung",
+  "Companion to AI Living",
+  {
+    "title": 439,
+    "url": 440,
+    "states": 441
+  },
+  "Samsung",
+  "https://storage.tfmtool.com/icons/2026/10/10/1791653337_6aca75d99a3bb/7344f49c-b5cf-413b-92b0-138eca3a8799.svg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=tfmtool-storage-service%40tfmtool-prod.iam.gserviceaccount.com%2F20261201%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261201T112937Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=619985d73c4f6fba8cd18255532c3766c7b52387e7b68389fcfb3ea4d43f91523006d792e87f4230fa990e6cbb9b530bdd7fda6ff73a66e85125ce56b9c48af28a5e056d3a6877fd742ed4ecd7ab31b951e84112aa32fffaca3ca163e107ff7ad23f12a7f39b479070c2e00544e9e74c29cc8e61f1c992a8fb908d50010ce46fb4b2943c74fd7b1fbf604a107269b17949c1ba5d1b982171dcb1432c53ca5020d0432a7e673b5157ef9aba9d157ad9cff8fd5b98ab369c38c840281bbfe94d0693a93483772a703e102c2cb35d8db112181da74e80103eeab1213c503ef9ab7f5cb95b6df5d4f738b16e23c5ce8f9bf02bcd16599affdb090c9a45333343c5f0",
+  [
+    442,
+    446,
+    450
+  ],
+  {
+    "name": 38,
+    "theme_colors": 443
+  },
+  [
+    444,
+    445
+  ],
+  {
+    "theme": 41,
+    "color": 42
+  },
+  {
+    "theme": 44,
+    "color": 45
+  },
+  {
+    "name": 47,
+    "theme_colors": 447
+  },
+  [
+    448,
+    449
+  ],
+  {
+    "theme": 41,
+    "color": 50
+  },
+  {
+    "theme": 44,
+    "color": 50
+  },
+  {
+    "name": 53,
+    "theme_colors": 451
+  },
+  [
+    452,
+    453
+  ],
+  {
+    "theme": 41,
+    "color": 56
+  },
+  {
+    "theme": 44,
+    "color": 58
+  },
+  {
+    "id": 455,
+    "name": 456,
+    "description": 457,
+    "icon": 458
+  },
+  22,
+  "tcl",
+  "TCL devices",
+  {
+    "title": 459,
+    "url": 460,
+    "states": 461
+  },
+  "TCL",
+  "https://storage.tfmtool.com/icons/2026/10/10/1791666713_6acaaa19248ce/923bc167-1e37-40ca-8c45-aeb2b645aee3.svg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=tfmtool-storage-service%40tfmtool-prod.iam.gserviceaccount.com%2F20261201%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261201T112937Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=98795c09bb1545b4b5e4f311ed4dc2b3c3c881242cd09443847a36934a0e96754231f7a871a150844c0cfb9170d1a6551b2c97aa9589a5d9be28d1ba2f06ff859db45c457dc39c4538de8362848f116e74ad444f3a3905a0c32356936fdb552d03d198ae79ba2b636278dc17772e349da589116438beb8fcc8ba9c8dd9ac42ac2ba824897e1f15f309293fa56f99e84ddf260639fb96eb9535ba4e72137ef344b3774d7e4bf0aeef9035fd82cb032b7f05b0fce38683e4b75d380bd0e5f781b199536b17051fee02121d5ebcd786c059026647b4ede129c5e812e174be8a9e6e99fe25de8984eaf1c553f7d54fafa39191806d52414f5599662f295c3620a2a5",
+  [
+    462,
+    466,
+    470
+  ],
+  {
+    "name": 38,
+    "theme_colors": 463
+  },
+  [
+    464,
+    465
+  ],
+  {
+    "theme": 41,
+    "color": 42
+  },
+  {
+    "theme": 44,
+    "color": 45
+  },
+  {
+    "name": 47,
+    "theme_colors": 467
+  },
+  [
+    468,
+    469
+  ],
+  {
+    "theme": 41,
+    "color": 50
+  },
+  {
+    "theme": 44,
+    "color": 50
+  },
+  {
+    "name": 53,
+    "theme_colors": 471
+  },
+  [
+    472,
+    473
+  ],
+  {
+    "theme": 41,
+    "color": 56
+  },
+  {
+    "theme": 44,
+    "color": 58
+  },
+  {
+    "id": 169,
+    "name": 475,
+    "description": 476,
+    "icon": 477
+  },
+  "tecno",
+  "Stop At Nothing",
+  {
+    "title": 33,
+    "url": 35,
+    "states": 478
+  },
+  [
+    479,
+    483,
+    487
+  ],
+  {
+    "name": 38,
+    "theme_colors": 480
+  },
+  [
+    481,
+    482
+  ],
+  {
+    "theme": 41,
+    "color": 42
+  },
+  {
+    "theme": 44,
+    "color": 45
+  },
+  {
+    "name": 47,
+    "theme_colors": 484
+  },
+  [
+    485,
+    486
+  ],
+  {
+    "theme": 41,
+    "color": 50
+  },
+  {
+    "theme": 44,
+    "color": 50
+  },
+  {
+    "name": 53,
+    "theme_colors": 488
+  },
+  [
+    489,
+    490
+  ],
+  {
+    "theme": 41,
+    "color": 56
+  },
+  {
+    "theme": 44,
+    "color": 58
+  },
+  {
+    "id": 492,
+    "name": 493,
+    "description": 494,
+    "icon": 495
+  },
+  6,
+  "vivo",
+  "Live the Joy",
+  {
+    "title": 496,
+    "url": 497,
+    "states": 498
+  },
+  "Vivo",
+  "https://storage.tfmtool.com/icons/2026/04/28/1777382359_69f0b3d73666f/fa0a328f-b373-4630-8f33-f5d8b2ce468b.svg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=tfmtool-storage-service%40tfmtool-prod.iam.gserviceaccount.com%2F20261201%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261201T112937Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=20182844296e38677d3bddc05900ee1c2a2f8b96695e464e565553fee572e2aaea1e92cc2fb76de130ae356ac64740743b7f00c401fa25ecafc82a601bff67fc9b850d51b158c1a0133198f0c927aade12059cadd7a3ad27cefc93bd4654989d240f14b225e5866a0d2ef3cd754bf8eaa07d02aeeaa600f0ac6f2d949db8cd3be7aba63f4533f14d5732b036c4e22e5ac9877ef48d0e0e3ab6c686fb11aced390292bbbfa04ed81ba1537efa80922f3b8eca50ba20b0aa491d5cb36e88e597dd6c1ed352c7410e4bf17bcfd016564f49eb2c8cfbcd74df30aae62423b50d2b7182dc8543649d098e07b35aaf689eb4f948084d7b825779e42c8833790421d5ec",
+  [
+    499,
+    503,
+    507
+  ],
+  {
+    "name": 38,
+    "theme_colors": 500
+  },
+  [
+    501,
+    502
+  ],
+  {
+    "theme": 41,
+    "color": 42
+  },
+  {
+    "theme": 44,
+    "color": 45
+  },
+  {
+    "name": 47,
+    "theme_colors": 504
+  },
+  [
+    505,
+    506
+  ],
+  {
+    "theme": 41,
+    "color": 50
+  },
+  {
+    "theme": 44,
+    "color": 50
+  },
+  {
+    "name": 53,
+    "theme_colors": 508
+  },
+  [
+    509,
+    510
+  ],
+  {
+    "theme": 41,
+    "color": 56
+  },
+  {
+    "theme": 44,
+    "color": 58
+  },
+  {
+    "id": 512,
+    "name": 513,
+    "description": 514,
+    "icon": 515
+  },
+  19,
+  "wiko",
+  "Wiko devices",
+  {
+    "title": 516,
+    "url": 517,
+    "states": 518
+  },
+  "Wiko",
+  "https://storage.tfmtool.com/icons/2026/10/10/1791666419_6acaa8f3a3d06/07b44cac-f90c-4d86-b143-d456d1181cf5.svg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=tfmtool-storage-service%40tfmtool-prod.iam.gserviceaccount.com%2F20261201%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261201T112937Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=a2cb6a5a564670851582723bce95a57128ca7ad1cab4f32d838898877f291280d27903f9bbed17b578407e848a94aa7f959ed47a14c9fed480aa366ce1ac341d6cc6094d5ea02d3c1f505f46a63903e1d619479613abe7dbde94fda9f84b48504a93bf27d227afd0d991e5d1c7d75e005d388ebcba678bf7cfe4772deea7f580cb88106ba9bd7c60d86eb3023b36dd38db94e6ea81cca642f2940dddf44f1946e438ef6474c3e992f6553805766d28a37865a1774b0177abfe65068905b46514af29ee7fdffb281504e48fe9974d20a2fcd71043e78b757bc3dc0145bf6c3d767b151bec0d70b780a5b6aa607beac05e26d5df32b40c7a03f2c5db6f882ecbf2",
+  [
+    519,
+    523,
+    527
+  ],
+  {
+    "name": 38,
+    "theme_colors": 520
+  },
+  [
+    521,
+    522
+  ],
+  {
+    "theme": 41,
+    "color": 42
+  },
+  {
+    "theme": 44,
+    "color": 45
+  },
+  {
+    "name": 47,
+    "theme_colors": 524
+  },
+  [
+    525,
+    526
+  ],
+  {
+    "theme": 41,
+    "color": 50
+  },
+  {
+    "theme": 44,
+    "color": 50
+  },
+  {
+    "name": 53,
+    "theme_colors": 528
+  },
+  [
+    529,
+    530
+  ],
+  {
+    "theme": 41,
+    "color": 56
+  },
+  {
+    "theme": 44,
+    "color": 58
+  },
+  {
+    "id": 532,
+    "name": 533,
+    "description": 534,
+    "icon": 535
+  },
+  11,
+  "xiaomi",
+  "\"Innovation for Everyone\"",
+  {
+    "title": 536,
+    "url": 537,
+    "states": 538
+  },
+  "Xaiomi",
+  "https://storage.tfmtool.com/icons/2026/05/17/1779017291_6a09a64bb451a/d56c7810-4b9c-4347-9285-1d91001b982c.svg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=tfmtool-storage-service%40tfmtool-prod.iam.gserviceaccount.com%2F20261201%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261201T112937Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=3565f689b9daa1bb44dea2c0940258f11f92f6d719ea118d3f005855097427c59fc7b4fb1a4ee370a5d6aca7dceefb910e546ae48aac87eccbe56e905b753fa6b2d3d0d5a894aa630f4c81f355e30cca2d76979e82ddc3c56eb0e6b895ab2172f0a9992898483d1d58c687993131f025d0746920e54331f6c92d3929d5296333528cab711e0a992ec3500be748e1240bd6d5242995d768a83724971803fd50314d4f6e68437fda665623190aced2cae7c080b2295aef9f2c28ea03245ee9dca239e15e9f76b0829b75cbf7877d17de66302384124abdd260ca13432b44274b8ef851d6cc0031f9fbd33d3d477e5ffb88809692c4d8dfc4a09080cdd667701ccc",
+  [
+    539,
+    543,
+    547
+  ],
+  {
+    "name": 38,
+    "theme_colors": 540
+  },
+  [
+    541,
+    542
+  ],
+  {
+    "theme": 41,
+    "color": 42
+  },
+  {
+    "theme": 44,
+    "color": 45
+  },
+  {
+    "name": 47,
+    "theme_colors": 544
+  },
+  [
+    545,
+    546
+  ],
+  {
+    "theme": 41,
+    "color": 50
+  },
+  {
+    "theme": 44,
+    "color": 50
+  },
+  {
+    "name": 53,
+    "theme_colors": 548
+  },
+  [
+    549,
+    550
+  ],
+  {
+    "theme": 41,
+    "color": 56
+  },
+  {
+    "theme": 44,
+    "color": 58
+  },
+  {
+    "id": 552,
+    "name": 553,
+    "description": 554,
+    "icon": 555
+  },
+  17,
+  "zte",
+  "ZTE devices",
+  {
+    "title": 556,
+    "url": 557,
+    "states": 558
+  },
+  "ZTE",
+  "https://storage.tfmtool.com/icons/2026/10/10/1791666202_6acaa81a27da1/4ac8056f-7e02-429e-8498-c5193bf09f64.svg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=tfmtool-storage-service%40tfmtool-prod.iam.gserviceaccount.com%2F20261201%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261201T112937Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=a9aad41b8d4970dbe706fe75161d0ce1e201247cac061c3e45c1b0f086f36662d736651831c2abc9ffde822ccbe6277a5410e26898984495091ceef6086c4d3ced912f4a674131ec8725dcda203c4e6315ba9ba61f274f582ef789ad2acf370aa18ef56d981ab02e0c380dc7bbc193b5af452db61aaa8e5f83fc3a772b577a5136c1b2df488044c2a9e78a1a9c23479c4b25e29f7736851746903f0f5111bfedf65037ff009f285a306e720bf785b5ba33910953a8d3c2a3e32f7c6d199e4f6394f2da18f06eef798972214c45b1797628106791638d6046d7219a47d01da726e3ca69677dbf0d47ff60149f236f8684d4bb845a1ad6d88198f1ef009e8ebbd1",
+  [
+    559,
+    563,
+    567
+  ],
+  {
+    "name": 38,
+    "theme_colors": 560
+  },
+  [
+    561,
+    562
+  ],
+  {
+    "theme": 41,
+    "color": 42
+  },
+  {
+    "theme": 44,
+    "color": 45
+  },
+  {
+    "name": 47,
+    "theme_colors": 564
+  },
+  [
+    565,
+    566
+  ],
+  {
+    "theme": 41,
+    "color": 50
+  },
+  {
+    "theme": 44,
+    "color": 50
+  },
+  {
+    "name": 53,
+    "theme_colors": 568
+  },
+  [
+    569,
+    570
+  ],
+  {
+    "theme": 41,
+    "color": 56
+  },
+  {
+    "theme": 44,
+    "color": 58
+  },
+  {
+    "error": 572,
+    "errorCode": 22,
+    "showableErrorCodes": 573
+  },
+  {},
+  [
+    574,
+    575,
+    576
+  ],
+  403,
+  404,
+  500
+]

@@ -1,0 +1,27 @@
+{
+  "source": "https://tfmtool.com/supported-models?q=camon+50&brand=tecno",
+  "fetched": "2026-12-01",
+  "note": "Codename CN7c/CN5c tidak dipublikasikan di payload web; mapping Ultra=CN7c berdasarkan region/user.",
+  "models": [
+    {
+      "tfm_title": "Camon 50",
+      "tfm_id": "69fa3abe0bacb4dd780a8bcb",
+      "module": "Mediatek Module",
+      "features_count": 16
+    },
+    {
+      "tfm_title": "Camon 50 Pro",
+      "tfm_id": "69f8c14d631c6f573a092c47",
+      "module": "Mediatek Module",
+      "features_count": 16,
+      "indo_mapping": "Bukan pilihan untuk CN7c MT6878 (India: CN5c)"
+    },
+    {
+      "tfm_title": "Camon 50 Ultra",
+      "tfm_id": "69f8c13a196055be0209b5b3",
+      "module": "Mediatek Module",
+      "features_count": 11,
+      "indo_cn7c_mapping": "Pilih ini untuk HP Indo bertuliskan Pro, codename CN7c / MT6878"
+    }
+  ]
+}
