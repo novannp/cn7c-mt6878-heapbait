@@ -50,3 +50,12 @@ tooling/       HeapBait T5 runners and utilities
 See **[CREDITS.md](CREDITS.md)**. Upstream Penumbra/Antumbra is by **Shomy**
 (`shomykohai`, AGPL-3.0-or-later); additional MediaTek research and tooling
 credits are listed there.
+
+## License
+
+This repository is distributed under the **GNU Affero General Public License
+v3.0 or later (AGPL-3.0-or-later)**. See **[LICENSE](LICENSE)**.
+
+The included `penumbra/` tree keeps its upstream license and headers in
+**[penumbra/LICENSE](penumbra/LICENSE)**. Third-party components remain under
+their respective licenses; see **[CREDITS.md](CREDITS.md)**.

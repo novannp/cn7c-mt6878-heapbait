@@ -17,6 +17,7 @@
 | [../da/README-DA.md](../da/README-DA.md) | Download Agent catalog |
 | [../patches/REAPPLY.md](../patches/REAPPLY.md) | Re-apply the Penumbra MT6878 patch |
 | [../CREDITS.md](../CREDITS.md) | Upstream projects, authors, and licenses |
+| [../LICENSE](../LICENSE) | AGPL-3.0-or-later |
 
 ## Research logs (Indonesian)
 

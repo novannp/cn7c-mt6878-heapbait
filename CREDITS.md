@@ -45,8 +45,11 @@ custom-firmware community. Credit belongs to the original authors below.
 
 ## License
 
-- Original **Penumbra** code: **AGPL-3.0-or-later**. See
-  [`penumbra/LICENSE`](penumbra/LICENSE).
-- CN7c-specific scripts and notes in this repository are provided for
-  interoperability and recovery research. Check the upstream licenses before
-  redistributing or using them commercially.
+This repository is distributed under the **GNU Affero General Public License
+v3.0 or later (AGPL-3.0-or-later)**. See [`LICENSE`](LICENSE).
+
+The included **Penumbra** tree retains its original **AGPL-3.0-or-later**
+license and headers. See [`penumbra/LICENSE`](penumbra/LICENSE).
+
+Third-party components remain under their respective licenses. Check the
+upstream projects above before redistributing or using their code commercially.
