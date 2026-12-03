@@ -1,6 +1,19 @@
 # CN7c / MT6878 Hub
 
-Recovery workspace for a **TECNO Camon 50 Pro 5G** (**CN7c**, MediaTek **MT6878 / Dimensity 7300/7400**) that bootlooped after a bad `vendor_boot_b`.
+> Bahasa Indonesia: [README_ID.md](README_ID.md)
+
+Recovery workspace for a **Tecno Camon 50 Pro 5G / 50 Ultra 5G** (**CN7c**, MediaTek **MT6878 / Dimensity 7300/7400**) that bootlooped after a bad `vendor_boot_b`.
+
+## Disclaimer
+
+This is a **device-specific recovery record** for the Tecno Camon 50 Pro 5G /
+50 Ultra 5G (CN7c, MT6878). It is **not a universal MediaTek flashing tool**.
+
+Other devices, even with MT6878 or a similar Dimensity chip, can have different
+firmware, DA, partition layout, auth, and heap behavior. If you use any part of
+this work on another device, you must do your **own research and testing**; do
+not blindly reuse the offsets, pads, payloads, or runner settings. Use at your
+own risk.
 
 ## Status
 
@@ -15,10 +28,10 @@ Stock `vendor_boot_b` was restored through the **T5 HeapBait** path. The device 
 
 ## Start here
 
-1. **[docs/INDEX.md](docs/INDEX.md)** - canonical index.
-2. **[docs/HEAPBAIT_T5_CN7C_EN.md](docs/HEAPBAIT_T5_CN7C_EN.md)** - English technical summary and reproduction.
-3. **[da/README-DA.md](da/README-DA.md)** - DA catalog.
-4. **[patches/REAPPLY.md](patches/REAPPLY.md)** - rebuild the patched Penumbra tree.
+1. **Index:** [English](docs/INDEX.md) | [Bahasa Indonesia](docs/INDEX_ID.md)
+2. **Technical summary:** [English](docs/HEAPBAIT_T5_CN7C_EN.md) | [Bahasa Indonesia](docs/HEAPBAIT_T5_CN7C_ID.md)
+3. **DA catalog:** [English](da/README-DA.md) | [Bahasa Indonesia](da/README-DA_ID.md)
+4. **Re-apply:** [English](patches/REAPPLY.md) | [Bahasa Indonesia](patches/REAPPLY_ID.md)
 
 ## Layout
 

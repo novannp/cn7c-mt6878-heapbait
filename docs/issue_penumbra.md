@@ -11,7 +11,7 @@ HeapBait exploit fails on MT6878 (Dimensity 7300/7400). Preloader handshake, DA1
 * OS: Windows 11
 
 ## Steps to reproduce the bug & eventual errors
-1. Device: Tecno Camon 50 Pro 5G (CN7c), MT6878, HW code `0x1375`, SBC=true SLA=false DAA=true, bootloader UNLOCKED, bootlooping (corrupted `vendor_boot_b`).
+1. Device: Tecno Camon 50 Pro 5G / 50 Ultra 5G (CN7c), MT6878, HW code `0x1375`, SBC=true SLA=false DAA=true, bootloader UNLOCKED, bootlooping (corrupted `vendor_boot_b`).
 2. Connect in **preloader mode** (power off + plug USB, no buttons). USB driver: libusb-win32, backend `-b libusb`.
 3. Run:
    ```

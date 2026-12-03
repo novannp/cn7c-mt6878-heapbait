@@ -1,14 +1,25 @@
-﻿# Handoff â€” HeapBait T5 (CN7c MT6878, restore `vendor_boot_b`)
+# Handoff â€” HeapBait T5 (CN7c MT6878, restore `vendor_boot_b`)
 
 > English summary: [HEAPBAIT_T5_CN7C_EN.md](HEAPBAIT_T5_CN7C_EN.md).
-> Credits and upstream licenses: [../CREDITS.md](../CREDITS.md).
+> Ringkasan Indonesia: [HEAPBAIT_T5_CN7C_ID.md](HEAPBAIT_T5_CN7C_ID.md).
+> Credits and upstream licenses: [../CREDITS_ID.md](../CREDITS_ID.md).
+
+## Disclaimer
+
+Ini adalah catatan pemulihan **khusus** Tecno Camon 50 Pro 5G / 50 Ultra 5G
+(CN7c, MT6878). Ini **bukan tool flashing MediaTek universal**. Perangkat lain,
+meskipun memakai MT6878 atau chip Dimensity yang mirip, bisa punya firmware, DA,
+layout partisi, auth, dan perilaku heap yang berbeda. Untuk perangkat lain,
+kamu harus melakukan **riset dan pengujian sendiri**; jangan memakai ulang
+offset, pad, payload, atau setting runner tanpa verifikasi. Risiko ditanggung
+sendiri.
 
 ## Koreksi klaim (2026-12-02)
 
 Dokumen asli mencampur fakta RE/log dengan overclaim. Yang di bawah ini mengikat; Â§2â€“Â§7 yang bertentangan dianggap salah.
 
 **Benar**
-- HP: TECNO Camon 50 Pro 5G, **CN7c**, MT6878 / Dimensity 7300/7400, hw `0x1375`, subcode `0x8A00`. Nama **Ultra** hanya alias TFM/region, bukan nama kotak Indo.
+- HP: Tecno Camon 50 Pro 5G / 50 Ultra 5G, **CN7c**, MT6878 / Dimensity 7300/7400, hw `0x1375`, subcode `0x8A00`. Nama **Ultra** hanya alias TFM/region, bukan nama kotak Indo.
 - Image stock `vendor_boot_STOCK_16.3.0.160SP03.img` SHA-256 `E1B81963â€¦E8D2` (file 64 MiB, di-hash ulang).
 - Live DA2: base `0x40000000`, size **`0x719F8`** (`penumbra\da.log`). Blob Ghidra `da2_code.bin` = **`0x71A08`** (beda 16 byte).
 - Handshake: `DAA=true SLA=false SBC=true`. `SLA=false` **bukan** berarti command flash sudah terbuka.
@@ -56,7 +67,7 @@ Dokumen asli mencampur fakta RE/log dengan overclaim. Yang di bawah ini mengikat
 
 ## 1. Tujuan & batas (TIDAK BOLEH dilanggar)
 
-- Pulihkan HP bootloop **TECNO Camon 50 Pro 5G**, **CN7c**, **MT6878**, hw `0x1375`, `0x8A00`. (**Ultra** hanya alias TFM/region.)
+- Pulihkan HP bootloop **Tecno Camon 50 Pro 5G / 50 Ultra 5G**, **CN7c**, **MT6878**, hw `0x1375`, `0x8A00`. (**Ultra** hanya alias TFM/region.)
   Stok partisi `vendor_boot_b`. **Free, nggak ada hardware paid.**
 - **Gratis, no paid auth** (blacklist user): Tecno ASC, CM2MT2, TFM, ISP shop, Needrom/Firmware-Drive,
   `tecno.auth`/`REALME_MT6878.auth` (ada tapi **bukan `cn7c_h788`**), `SECURITY-SET-FLASH-POLICY` RSA tak terkalahkan.

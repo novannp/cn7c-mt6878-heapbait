@@ -1,10 +1,10 @@
-# Flash Report — Tecno Camon 50 Pro 5G (CN7c / MT6878)
+# Flash Report — Tecno Camon 50 Pro 5G / 50 Ultra 5G (CN7c / MT6878)
 
 ## Summary
 Device bootloops because `vendor_boot_b` was overwritten with a custom recovery image (oversized ramdisk). Goal: flash the stock `vendor_boot_b`. Main blocker: **DAA (Transsion auth)** + HeapBait exploit timing out.
 
 ## Device Info
-- Model: Tecno Camon 50 Pro 5G (CN7c)
+- Model: Tecno Camon 50 Pro 5G / 50 Ultra 5G (CN7c)
 - Chipset: MT6878 / Dimensity 7300/7400 (HW code `0x1375`, subcode `0x8A00`, version `0xCA00`)
 - Bootloader: UNLOCKED
 - SecCFG: SBC=true, SLA=false, **DAA=true**

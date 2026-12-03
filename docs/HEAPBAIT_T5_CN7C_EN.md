@@ -1,10 +1,20 @@
 # HeapBait T5 on CN7c / MT6878 - English Summary
 
-## Result
-
+> Bahasa Indonesia: [HEAPBAIT_T5_CN7C_ID.md](HEAPBAIT_T5_CN7C_ID.md).
 > Detailed Indonesian research log: [HEAPBAIT_T5_CN7C.md](HEAPBAIT_T5_CN7C.md).
 
-Stock `vendor_boot_b` was restored on a bootlooping **TECNO Camon 50 Pro 5G**
+## Disclaimer
+
+This is a **device-specific recovery record** for the Tecno Camon 50 Pro 5G /
+50 Ultra 5G (CN7c, MT6878). It is **not a universal MediaTek flashing tool**.
+Other devices, even with MT6878 or a similar Dimensity chip, can have different
+firmware, DA, partition layout, auth, and heap behavior. If you use any part of
+this work on another device, do your **own research and testing**; do not blindly
+reuse the offsets, pads, payloads, or runner settings. Use at your own risk.
+
+## Result
+
+Stock `vendor_boot_b` was restored on a bootlooping **Tecno Camon 50 Pro 5G / 50 Ultra 5G**
 (**CN7c**, MediaTek **MT6878 / Dimensity 7300/7400**, hw `0x1375`, sub `0x8A00`). The phone now boots
 normally.
 

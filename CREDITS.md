@@ -1,5 +1,7 @@
 # Credits
 
+> Bahasa Indonesia: [CREDITS_ID.md](CREDITS_ID.md)
+
 This repository builds on the work of the MediaTek reverse-engineering and
 custom-firmware community. Credit belongs to the original authors below.
 

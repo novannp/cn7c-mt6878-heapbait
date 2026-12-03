@@ -1,5 +1,7 @@
 # Download Agent (MT6878) catalog
 
+> Bahasa Indonesia: [README-DA_ID.md](README-DA_ID.md)
+
 | Location | Description |
 |----------|-------------|
 | `stock/` | Copy/hardlink of the DA from the CN7c SP Flash package (`DA_BR_CN7c_stock.bin`) - **post-patch** |
@@ -23,3 +25,9 @@ strings candidates\DA_BR_....bin | Select-String MTK_DA_v6
 ```
 
 The string `"Dest XML file name buffer overflow"` means the DA recognizes the overflow (classic HeapB8 is dead).
+
+## Disclaimer
+
+This catalog is specific to CN7c / MT6878 research. DA binaries from other
+devices are not guaranteed to be compatible; do not use them on another device
+without your own research and verification.

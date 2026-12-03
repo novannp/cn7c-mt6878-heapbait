@@ -1,7 +1,7 @@
 # Roadmap — Cari exploit baru buat MT6878 (Dimensity 7300/7400)
 
 ## Tujuan
-Flash `vendor_boot_b` di Tecno Camon 50 Pro 5G (MT6878, hw 0x1375) yang bootloop,
+Flash `vendor_boot_b` di Tecno Camon 50 Pro 5G / 50 Ultra 5G (MT6878, hw 0x1375) yang bootloop,
 tanpa auth SLA berbayar.
 
 ## Kenapa exploit lama buntu

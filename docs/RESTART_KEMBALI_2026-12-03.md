@@ -4,7 +4,7 @@
 Restore stock `vendor_boot_b` (`C:\CN7c\UNTUK_TEKNISI\vendor_boot_STOCK_16.3.0.160SP03.img`, 64 MiB, SHA-256 `E1B819631996687A9C1C5DDA230D8909FE99D61576FB350C33EB021EFCCBE8D2`) untuk memperbaiki bootloop `vendor_boot_b`, via penumbra/antumbra.
 
 ## Device
-Tecno Camon 50 Pro 5G, **MT6878/CN7c**, hw `0x1375`, sub `0x8A00`, SBC=true, SLA=false, DAA=true, unlocked, slot **b**. Preloader **PID 2000**, BROM **PID 0003**, COM14.
+Tecno Camon 50 Pro 5G / 50 Ultra 5G, **MT6878/CN7c**, hw `0x1375`, sub `0x8A00`, SBC=true, SLA=false, DAA=true, unlocked, slot **b**. Preloader **PID 2000**, BROM **PID 0003**, COM14.
 Repo `C:\CN7c\mt6878-cn7c`; exe `penumbra\target\debug\antumbra.exe`.
 
 ## DA

@@ -1,8 +1,18 @@
 # CN7c / MT6878 - Canonical Index
 
+> Bahasa Indonesia: [INDEX_ID.md](INDEX_ID.md)
+
+## Disclaimer
+
+This repository is a **device-specific recovery record** for the Tecno Camon 50
+Pro 5G / 50 Ultra 5G (CN7c, MT6878). It is **not a universal MediaTek flashing
+tool**. Other devices must be researched and tested independently; do not reuse
+the offsets, pads, payloads, or runner settings without verification. Use at
+your own risk.
+
 ## Device and result
 
-- **TECNO Camon 50 Pro 5G (CN7c)**, SoC **MT6878 / Dimensity 7300/7400** (hw `0x1375`), bootloop -> stock `vendor_boot_b` restored.
+- **Tecno Camon 50 Pro 5G / 50 Ultra 5G (CN7c)**, SoC **MT6878 / Dimensity 7300/7400** (hw `0x1375`), bootloop -> stock `vendor_boot_b` restored.
 - Image: `C:\CN7c\UNTUK_TEKNISI\vendor_boot_STOCK_16.3.0.160SP03.img`
 - SHA-256: `E1B819631996687A9C1C5DDA230D8909FE99D61576FB350C33EB021EFCCBE8D2`
 - Status: **success**, phone boots normally.
@@ -11,12 +21,18 @@
 
 | File | Content |
 |------|---------|
-| [../README.md](../README.md) | Project entry point |
-| [HEAPBAIT_T5_CN7C_EN.md](HEAPBAIT_T5_CN7C_EN.md) | English technical summary + successful reproduction |
-| [NEXT_CN7c_2026-12-03.md](NEXT_CN7c_2026-12-03.md) | Post-recovery handoff and status |
-| [../da/README-DA.md](../da/README-DA.md) | Download Agent catalog |
-| [../patches/REAPPLY.md](../patches/REAPPLY.md) | Re-apply the Penumbra MT6878 patch |
-| [../CREDITS.md](../CREDITS.md) | Upstream projects, authors, and licenses |
+| [../README.md](../README.md) | Project entry point (EN) |
+| [../README_ID.md](../README_ID.md) | Project entry point (ID) |
+| [HEAPBAIT_T5_CN7C_EN.md](HEAPBAIT_T5_CN7C_EN.md) | Technical summary + successful reproduction (EN) |
+| [HEAPBAIT_T5_CN7C_ID.md](HEAPBAIT_T5_CN7C_ID.md) | Technical summary + successful reproduction (ID) |
+| [NEXT_CN7c_2026-12-03.md](NEXT_CN7c_2026-12-03.md) | Post-recovery handoff and status (EN) |
+| [NEXT_CN7c_2026-12-03_ID.md](NEXT_CN7c_2026-12-03_ID.md) | Post-recovery handoff and status (ID) |
+| [../da/README-DA.md](../da/README-DA.md) | Download Agent catalog (EN) |
+| [../da/README-DA_ID.md](../da/README-DA_ID.md) | Download Agent catalog (ID) |
+| [../patches/REAPPLY.md](../patches/REAPPLY.md) | Re-apply the Penumbra MT6878 patch (EN) |
+| [../patches/REAPPLY_ID.md](../patches/REAPPLY_ID.md) | Re-apply the Penumbra MT6878 patch (ID) |
+| [../CREDITS.md](../CREDITS.md) | Upstream projects, authors, and licenses (EN) |
+| [../CREDITS_ID.md](../CREDITS_ID.md) | Upstream projects, authors, and licenses (ID) |
 | [../LICENSE](../LICENSE) | AGPL-3.0-or-later |
 
 ## Research logs (Indonesian)

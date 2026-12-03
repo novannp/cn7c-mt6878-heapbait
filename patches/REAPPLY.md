@@ -1,5 +1,7 @@
 # Re-apply the MT6878 patch to a clean Penumbra clone
 
+> Bahasa Indonesia: [REAPPLY_ID.md](REAPPLY_ID.md)
+
 ## Prerequisites
 
 - Rust toolchain + `cargo`
@@ -41,3 +43,9 @@ cargo build -p antumbra --no-default-features
 ```powershell
 .\target\debug\antumbra.exe -b libusb -v -d "C:\CN7c\firmware\...\DA_BR.bin" download vendor_boot_b "C:\CN7c\UNTUK_TEKNISI\vendor_boot_STOCK_16.3.0.160SP03.img"
 ```
+
+## Disclaimer
+
+The patch and settings here were tested only on CN7c / MT6878. Other devices
+must be explored independently; offsets, DA behavior, and heap layout can
+differ. Do not flash another device without verification.

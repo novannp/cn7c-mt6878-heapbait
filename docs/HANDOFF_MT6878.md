@@ -1,4 +1,4 @@
-# HANDOFF — MT6878 (Tecno Camon 50 Pro 5G) — flash vendor_boot_b
+# HANDOFF — MT6878 (Tecno Camon 50 Pro 5G / 50 Ultra 5G) — flash vendor_boot_b
 
 > Dokumen buat sesi berikutnya supaya bisa lanjut tanpa mulai dari nol.
 
