@@ -4,9 +4,22 @@
 
 | Lokasi | Deskripsi |
 |--------|-----------|
-| `stock/` | Salinan/hardlink DA dari paket SP Flash CN7c (`DA_BR_CN7c_stock.bin`) - **post-patch** |
+| `stock/` | Salinan DA stock; lihat DA recovery terverifikasi di bawah |
 | `candidates/` | DA dari perangkat/koleksi lain (GODLY, Xiaomi, prepatch, zip, auth) |
 | `dumps/` | Potongan DA2/DA1 untuk RE (`da2_tecno*.bin`, dll.) |
+
+### DA recovery terverifikasi
+
+`stock/DA_BR_CN7c_success_2026-03-11.bin` adalah **DA stock persis yang dipakai
+saat recovery CN7c berhasil**.
+
+- Versi: `MTK_DA_v6_2026-03-11 11:07:56`
+- Size: `1.284.924` bytes (`0x139B3C`)
+- SHA-256: `E02F35779091B30A9B400A9819EF3DC1DF9925093B957C6279223C76E7CFF072`
+- File checksum: `stock/DA_BR_CN7c_success_2026-03-11.sha256`
+
+`stock/DA_BR_CN7c_stock.bin` adalah build Juli yang lebih baru dan **tidak**
+dipakai pada run sukses.
 
 ## Status build (ringkasan)
 

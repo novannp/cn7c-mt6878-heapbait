@@ -4,9 +4,22 @@
 
 | Location | Description |
 |----------|-------------|
-| `stock/` | Copy/hardlink of the DA from the CN7c SP Flash package (`DA_BR_CN7c_stock.bin`) - **post-patch** |
+| `stock/` | Stock DA copies; see the verified recovery DA below |
 | `candidates/` | DAs from other devices / collections (GODLY, Xiaomi, prepatch, zip, auth) |
 | `dumps/` | DA2/DA1 slices for RE (`da2_tecno*.bin`, etc.) |
+
+### Verified recovery DA
+
+`stock/DA_BR_CN7c_success_2026-03-11.bin` is the **exact stock DA used in the
+successful CN7c recovery**.
+
+- Version: `MTK_DA_v6_2026-03-11 11:07:56`
+- Size: `1,284,924` bytes (`0x139B3C`)
+- SHA-256: `E02F35779091B30A9B400A9819EF3DC1DF9925093B957C6279223C76E7CFF072`
+- Checksum file: `stock/DA_BR_CN7c_success_2026-03-11.sha256`
+
+`stock/DA_BR_CN7c_stock.bin` is a different, newer July build and was **not**
+used in the successful run.
 
 ## Build status (summary)
 
