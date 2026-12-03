@@ -36,6 +36,7 @@ DEFAULT_IMG = Path(r"C:\CN7c\UNTUK_TEKNISI\vendor_boot_STOCK_16.3.0.160SP03.img"
 
 POWERSHELL = shutil.which("pwsh") or shutil.which("powershell") or "powershell.exe"
 CREATE_NO_WINDOW = getattr(subprocess, "CREATE_NO_WINDOW", 0)
+CREATE_NEW_CONSOLE = getattr(subprocess, "CREATE_NEW_CONSOLE", 0)
 CREATE_NEW_PROCESS_GROUP = getattr(subprocess, "CREATE_NEW_PROCESS_GROUP", 0)
 
 SUCCESS_MARKERS = ("Download_data end", "[Storage Write]", "FLASH OK")
@@ -341,6 +342,17 @@ class Cn7cGui:
         self.status_label.configure(foreground="#1d4ed8")
         self.progress.start(12)
 
+        # antumbra chooses TUI when it has no console. Give PowerShell a hidden
+        # console so antumbra stays in CLI mode and prints its native
+        # "Waiting for MTK device..." line into the GUI log.
+        startupinfo = None
+        creationflags = CREATE_NO_WINDOW | CREATE_NEW_PROCESS_GROUP
+        if os.name == "nt":
+            startupinfo = subprocess.STARTUPINFO()
+            startupinfo.dwFlags |= subprocess.STARTF_USESHOWWINDOW
+            startupinfo.wShowWindow = subprocess.SW_HIDE
+            creationflags = CREATE_NEW_CONSOLE | CREATE_NEW_PROCESS_GROUP
+
         try:
             self.proc = subprocess.Popen(
                 cmd,
@@ -353,7 +365,8 @@ class Cn7cGui:
                 encoding="utf-8",
                 errors="replace",
                 bufsize=1,
-                creationflags=CREATE_NO_WINDOW | CREATE_NEW_PROCESS_GROUP,
+                startupinfo=startupinfo,
+                creationflags=creationflags,
             )
         except Exception as exc:  # noqa: BLE001 - show the real failure in the UI
             self.running = False
@@ -455,6 +468,20 @@ class Cn7cGui:
         self.log.insert("end", line + "\n")
         self.log.see("end")
         self.log.configure(state="disabled")
+        self._status_from_line(line)
+
+    def _status_from_line(self, line: str) -> None:
+        if not self.running:
+            return
+        if "Waiting for MTK device" in line:
+            self.status_var.set("Antumbra: waiting for MTK device...")
+            self.status_label.configure(foreground="#b45309")
+        elif "Found MTK port" in line:
+            self.status_var.set("Device MTK terdeteksi. Memproses...")
+            self.status_label.configure(foreground="#1d4ed8")
+        elif "inline flash" in line and "%" in line:
+            self.status_var.set("Menulis vendor_boot_b...")
+            self.status_label.configure(foreground="#1d4ed8")
 
     def _open_logs(self) -> None:
         LOGS_DIR.mkdir(parents=True, exist_ok=True)
