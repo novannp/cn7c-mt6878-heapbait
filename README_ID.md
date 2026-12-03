@@ -40,17 +40,33 @@ boot normal.
 4. **[da/README-DA_ID.md](da/README-DA_ID.md)** - katalog DA.
 5. **[patches/REAPPLY_ID.md](patches/REAPPLY_ID.md)** - rebuild Penumbra.
 
+## GUI
+
+Wrapper Python/Tkinter untuk Windows, khusus jalur T5:
+
+```powershell
+python .\cn7c_gui.py
+```
+
+Atau klik dua kali `run_gui.bat`.
+
+GUI memakai DA terverifikasi di `da/stock/` secara default, hanya menulis
+`vendor_boot_b`, mewajibkan checkbox konfirmasi, dan tidak menyentuh
+`preloader`/`lk` atau partisi NV. Di belakang layar tetap memakai runner
+PowerShell yang sama dengan jalur CLI.
+
 ## Struktur
 
 ```text
 docs/          Dokumen masuk EN + log riset Indonesia
-da/            Katalog DA dan catatan (binary DA besar lokal)
+da/            Katalog DA; DA sukses terverifikasi ada di da/stock/
 sim/           Simulator miniheap
 re/            Decompilasi Ghidra + skrip reverse-engineering
 exploits/      Port sla_xml MT6878
 penumbra/      Source Penumbra + patch lokal CN7c
 patches/       Patch file + panduan re-apply
 tooling/       Runner HeapBait T5 dan utilitas
+cn7c_gui.py    GUI Python/Tkinter untuk recovery T5
 ```
 
 ## Keamanan
@@ -66,8 +82,9 @@ tooling/       Runner HeapBait T5 dan utilitas
 
 ## Lokal saja
 
-`backups/`, `logs/`, `penumbra/docs/`, image firmware, binary DA, dan file auth
-tetap di mesin lokal dan di-ignore oleh Git.
+`backups/`, `logs/`, `penumbra/docs/`, image firmware, binary DA yang belum
+terverifikasi, dan file auth tetap di mesin lokal dan di-ignore oleh Git. DA
+sukses yang sudah terverifikasi di-track di `da/stock/`.
 
 ## Kredit
 

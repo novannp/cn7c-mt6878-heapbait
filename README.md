@@ -33,17 +33,33 @@ Stock `vendor_boot_b` was restored through the **T5 HeapBait** path. The device 
 3. **DA catalog:** [English](da/README-DA.md) | [Bahasa Indonesia](da/README-DA_ID.md)
 4. **Re-apply:** [English](patches/REAPPLY.md) | [Bahasa Indonesia](patches/REAPPLY_ID.md)
 
+## GUI
+
+Windows-only Python/Tkinter wrapper for the T5 recovery path:
+
+```powershell
+python .\cn7c_gui.py
+```
+
+Or double-click `run_gui.bat`.
+
+The GUI uses the verified DA in `da/stock/` by default, writes only
+`vendor_boot_b`, requires the confirmation checkbox, and does not touch
+`preloader`/`lk` or NV partitions. It still runs the same PowerShell runner as
+the CLI path.
+
 ## Layout
 
 ```text
 docs/          English entry docs + Indonesian research logs
-da/            DA catalog and notes (large DA binaries are local-only)
+da/            DA catalog; verified success DA is in da/stock/
 sim/           miniheap simulator
 re/            Ghidra decompilation + reverse-engineering scripts
 exploits/      MT6878 sla_xml port
 penumbra/      Penumbra source + local CN7c patches
 patches/       patch file + reapply guide
 tooling/       HeapBait T5 runners and utilities
+cn7c_gui.py    Python/Tkinter GUI for the T5 recovery
 ```
 
 ## Safety
@@ -56,7 +72,7 @@ tooling/       HeapBait T5 runners and utilities
 
 ## Local-only
 
-`backups/`, `logs/`, `penumbra/docs/`, firmware images, DA binaries, and auth files stay on the local machine and are git-ignored.
+`backups/`, `logs/`, `penumbra/docs/`, firmware images, unverified DA binaries, and auth files stay on the local machine and are git-ignored. The verified success DA is tracked in `da/stock/`.
 
 ## Credits
 

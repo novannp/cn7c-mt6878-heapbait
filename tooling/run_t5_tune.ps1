@@ -31,7 +31,9 @@ param(
   [string]$SourceFile = "",
   [int]$FnameLen = 0,
   [switch]$AllowLongFname,
-  [int]$MaxRuns = 1
+  [int]$MaxRuns = 1,
+  [string]$Da = "",
+  [string]$Img = ""
 )
 
 $Hub = "C:\CN7c\mt6878-cn7c"
@@ -99,4 +101,10 @@ if ($FnameLen -gt 16 -and -not $AllowLongFname) {
 }
 
 Write-Host "T5 tune: reg=$Reg gate=$Gate marker=$Marker no_xx=$NoXx ref=$Ref chain_loop=$ChainLoop nodes=$Nodes fname_len=$FnameLen allow_long=$AllowLongFname oracle=$Oracle ladder=$Ladder" -ForegroundColor Cyan
-& $Runner -Ladder $Ladder -MaxRuns $MaxRuns
+$runnerArgs = @{
+  Ladder  = $Ladder
+  MaxRuns = $MaxRuns
+}
+if ($Da)  { $runnerArgs.Da = $Da }
+if ($Img) { $runnerArgs.Img = $Img }
+& $Runner @runnerArgs
