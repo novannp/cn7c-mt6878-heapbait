@@ -2,7 +2,7 @@
 
 ## Device and result
 
-- **TECNO Camon 50 Pro 5G (CN7c)**, SoC **MT6878** (hw `0x1375`), bootloop -> stock `vendor_boot_b` restored.
+- **TECNO Camon 50 Pro 5G (CN7c)**, SoC **MT6878 / Dimensity 7300/7400** (hw `0x1375`), bootloop -> stock `vendor_boot_b` restored.
 - Image: `C:\CN7c\UNTUK_TEKNISI\vendor_boot_STOCK_16.3.0.160SP03.img`
 - SHA-256: `E1B819631996687A9C1C5DDA230D8909FE99D61576FB350C33EB021EFCCBE8D2`
 - Status: **success**, phone boots normally.

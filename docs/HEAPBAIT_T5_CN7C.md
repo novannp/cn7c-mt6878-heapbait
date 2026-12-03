@@ -8,7 +8,7 @@
 Dokumen asli mencampur fakta RE/log dengan overclaim. Yang di bawah ini mengikat; Â§2â€“Â§7 yang bertentangan dianggap salah.
 
 **Benar**
-- HP: TECNO Camon 50 Pro 5G, **CN7c**, MT6878, hw `0x1375`, subcode `0x8A00`. Nama **Ultra** hanya alias TFM/region, bukan nama kotak Indo.
+- HP: TECNO Camon 50 Pro 5G, **CN7c**, MT6878 / Dimensity 7300/7400, hw `0x1375`, subcode `0x8A00`. Nama **Ultra** hanya alias TFM/region, bukan nama kotak Indo.
 - Image stock `vendor_boot_STOCK_16.3.0.160SP03.img` SHA-256 `E1B81963â€¦E8D2` (file 64 MiB, di-hash ulang).
 - Live DA2: base `0x40000000`, size **`0x719F8`** (`penumbra\da.log`). Blob Ghidra `da2_code.bin` = **`0x71A08`** (beda 16 byte).
 - Handshake: `DAA=true SLA=false SBC=true`. `SLA=false` **bukan** berarti command flash sudah terbuka.

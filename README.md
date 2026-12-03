@@ -1,6 +1,6 @@
 # CN7c / MT6878 Hub
 
-Recovery workspace for a **TECNO Camon 50 Pro 5G** (**CN7c**, MediaTek **MT6878**) that bootlooped after a bad `vendor_boot_b`.
+Recovery workspace for a **TECNO Camon 50 Pro 5G** (**CN7c**, MediaTek **MT6878 / Dimensity 7300/7400**) that bootlooped after a bad `vendor_boot_b`.
 
 ## Status
 

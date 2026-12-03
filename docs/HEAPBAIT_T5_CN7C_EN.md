@@ -5,7 +5,7 @@
 > Detailed Indonesian research log: [HEAPBAIT_T5_CN7C.md](HEAPBAIT_T5_CN7C.md).
 
 Stock `vendor_boot_b` was restored on a bootlooping **TECNO Camon 50 Pro 5G**
-(**CN7c**, MediaTek **MT6878**, hw `0x1375`, sub `0x8A00`). The phone now boots
+(**CN7c**, MediaTek **MT6878 / Dimensity 7300/7400**, hw `0x1375`, sub `0x8A00`). The phone now boots
 normally.
 
 - Target partition: `vendor_boot_b` only

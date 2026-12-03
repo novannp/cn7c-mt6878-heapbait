@@ -5,7 +5,7 @@ Device bootloops because `vendor_boot_b` was overwritten with a custom recovery 
 
 ## Device Info
 - Model: Tecno Camon 50 Pro 5G (CN7c)
-- Chipset: MT6878 / Dimensity 7300 (HW code `0x1375`, subcode `0x8A00`, version `0xCA00`)
+- Chipset: MT6878 / Dimensity 7300/7400 (HW code `0x1375`, subcode `0x8A00`, version `0xCA00`)
 - Bootloader: UNLOCKED
 - SecCFG: SBC=true, SLA=false, **DAA=true**
 - Firmware: `CN7c-16.3.0.160SP03_OP005PF001M1` (Android 16), active slot = b

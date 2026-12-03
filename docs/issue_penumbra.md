@@ -1,6 +1,6 @@
 # Describe the bug
 
-HeapBait exploit fails on MT6878 (Dimensity 7300). Preloader handshake, DA1/DA2 upload, and HeapBait vulnerability detection all succeed, but the exploit stalls — first at the `hakujoudai` shellcode upload, and (after a timeout fix) at the Stage 3 heap-overflow trigger.
+HeapBait exploit fails on MT6878 (Dimensity 7300/7400). Preloader handshake, DA1/DA2 upload, and HeapBait vulnerability detection all succeed, but the exploit stalls - first at the `hakujoudai` shellcode upload, and (after a timeout fix) at the Stage 3 heap-overflow trigger.
 
 - **Expected:** HeapBait exploit completes (DAA/SBC bypass), then the partition write proceeds normally.
 - **Actual:** `Error: Timeout`. Originally right after `[Exploit] Sending Hakujoudai...`; after increasing the `read_ack` timeout, the shellcode upload succeeds but the DA crashes at the overflow trigger.

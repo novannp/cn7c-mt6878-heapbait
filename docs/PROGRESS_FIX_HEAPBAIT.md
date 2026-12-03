@@ -3,7 +3,7 @@
 > **Kanonik:** salinan aktif ada di `C:\CN7c\mt6878-cn7c\docs\`. Koreksi alamat: `dpc->cb` = `0x40090038` (bukan `0x40090030`). Lihat [INDEX.md](INDEX.md).
 
 ## Tujuan
-Flash `vendor_boot_b` stock di Tecno Camon 50 Pro 5G (MT6878/Dimensity 7300) yang bootloop.
+Flash `vendor_boot_b` stock di Tecno Camon 50 Pro 5G (MT6878/Dimensity 7300/7400) yang bootloop.
 Blocker: DAA (Transsion auth) + exploit HeapBait yang crash di Stage 3.
 
 ## Status & Temuan
