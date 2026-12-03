@@ -24,7 +24,7 @@ data fault: PC at 0x4000c888, FAR 0x1400000014000010
 
 The DA faulted **after** the storage write, while tearing down the heap. The host reported a timeout, but the image had already been written.
 
-**AI disclosure:** I used an AI assistant (OpenCode + DeepSeek V4.1 Flash) for log analysis, code exploration, and drafting this issue. I ran the hardware tests and verified the recovery myself. I am not submitting AI-generated code. I understand that `CONTRIBUTING.md` says AI-generated contributions are not accepted; if this issue is unwelcome for that reason, please close it and I will respect that.
+**Context and AI disclosure:** I am a beginner in Android/MediaTek reverse engineering and flashing; I am a device owner learning as I go, not an experienced developer. I used an AI assistant (OpenCode + DeepSeek V4.1 Flash) for log analysis, code exploration, and drafting this issue. I ran the hardware tests and verified the recovery myself. I am not submitting AI-generated code. I understand that `CONTRIBUTING.md` says AI-generated contributions are not accepted; if this issue is unwelcome for that reason, please close it and I will respect that.
 
 A few small suggestions from this recovery:
 
