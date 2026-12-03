@@ -1,11 +1,11 @@
 <!--
 DRAFT - not filed upstream.
 
-Suggested title: Successful MT6878 / CN7c recovery, plus a few suggestions
+Suggested title: Recovered a bootlooping Tecno CN7c (MT6878): report and suggestions
 Suggested label: none (blank issue)
 
 Post with:
-gh issue create -R shomykohai/penumbra --title "Successful MT6878 / CN7c recovery, plus a few suggestions" --body-file docs/issue_penumbra_success.md
+gh issue create -R shomykohai/penumbra --title "Recovered a bootlooping Tecno CN7c (MT6878): report and suggestions" --body-file docs/issue_penumbra_success.md
 -->
 
 Hi,
