@@ -74,8 +74,8 @@ class Cn7cGui:
         warning = tk.Label(
             outer,
             text=(
-                "KHUSUS CN7c / MT6878  |  hanya vendor_boot_b  |  "
-                "JANGAN flash preloader/lk, JANGAN hapus partisi NV"
+                "CN7c / MT6878 ONLY  |  vendor_boot_b only  |  "
+                "DO NOT flash preloader/lk, DO NOT erase NV partitions"
             ),
             bg="#7f1d1d",
             fg="white",
@@ -89,12 +89,12 @@ class Cn7cGui:
         paths.pack(fill="x", pady=(0, 8))
         paths.columnconfigure(1, weight=1)
 
-        ttk.Label(paths, text="DA stock").grid(row=0, column=0, sticky="w", padx=(0, 8))
+        ttk.Label(paths, text="Stock DA").grid(row=0, column=0, sticky="w", padx=(0, 8))
         self.da_var = tk.StringVar(
             value=str(VERIFIED_DA if VERIFIED_DA.is_file() else FALLBACK_DA)
         )
         ttk.Entry(paths, textvariable=self.da_var).grid(row=0, column=1, sticky="ew")
-        ttk.Button(paths, text="Pilih...", command=self._browse_da).grid(
+        ttk.Button(paths, text="Browse...", command=self._browse_da).grid(
             row=0, column=2, padx=(8, 0)
         )
 
@@ -105,20 +105,20 @@ class Cn7cGui:
         ttk.Entry(paths, textvariable=self.img_var).grid(
             row=1, column=1, sticky="ew", pady=(6, 0)
         )
-        ttk.Button(paths, text="Pilih...", command=self._browse_img).grid(
+        ttk.Button(paths, text="Browse...", command=self._browse_img).grid(
             row=1, column=2, padx=(8, 0), pady=(6, 0)
         )
 
         ttk.Label(
             paths,
             text=(
-                "Default DA = DA stock yang sudah terbukti sukses. "
-                "Image default = vendor_boot_b stock 64 MiB."
+                "Default DA = verified stock DA. "
+                "Default image = stock vendor_boot_b 64 MiB."
             ),
             foreground="#555555",
         ).grid(row=2, column=0, columnspan=3, sticky="w", pady=(6, 0))
 
-        opts = ttk.LabelFrame(outer, text="Opsi T5", padding=10)
+        opts = ttk.LabelFrame(outer, text="T5 Options", padding=10)
         opts.pack(fill="x", pady=(0, 8))
 
         self.ladder_var = tk.StringVar(value="50")
@@ -136,7 +136,7 @@ class Cn7cGui:
         ttk.Entry(opts, textvariable=self.maxruns_var, width=8).grid(
             row=0, column=3, sticky="w", padx=(6, 18)
         )
-        ttk.Label(opts, text="Repair F (opsional)").grid(row=0, column=4, sticky="w")
+        ttk.Label(opts, text="Repair F (optional)").grid(row=0, column=4, sticky="w")
         ttk.Entry(opts, textvariable=self.repair_f_var, width=14).grid(
             row=0, column=5, sticky="w", padx=(6, 0)
         )
@@ -149,7 +149,7 @@ class Cn7cGui:
         ttk.Entry(opts, textvariable=self.nodes_var, width=8).grid(
             row=1, column=3, sticky="w", padx=(6, 18), pady=(6, 0)
         )
-        ttk.Label(opts, text="Source file (opsional)").grid(
+        ttk.Label(opts, text="Source file (optional)").grid(
             row=1, column=4, sticky="w", pady=(6, 0)
         )
         ttk.Entry(opts, textvariable=self.source_file_var, width=14).grid(
@@ -167,8 +167,8 @@ class Cn7cGui:
         for text, var in (
             ("ProbeMax", self.probe_max_var),
             ("ChainLoop", self.chain_loop_var),
-            ("ForceFlash (tulis vendor_boot_b)", self.force_flash_var),
-            ("NoXx (eksperimental)", self.no_xx_var),
+            ("ForceFlash (write vendor_boot_b)", self.force_flash_var),
+            ("NoXx (experimental)", self.no_xx_var),
             ("Ref", self.ref_var),
             ("Oracle", self.oracle_var),
         ):
@@ -176,21 +176,21 @@ class Cn7cGui:
                 side="left", padx=(0, 14)
             )
 
-        safety = ttk.LabelFrame(outer, text="Konfirmasi", padding=10)
+        safety = ttk.LabelFrame(outer, text="Confirmation", padding=10)
         safety.pack(fill="x", pady=(0, 8))
         self.confirm_var = tk.BooleanVar(value=False)
         ttk.Checkbutton(
             safety,
             text=(
-                "Saya paham ini eksperimental, hanya untuk CN7c/MT6878, "
-                "dan hanya menulis vendor_boot_b."
+                "I understand this is experimental, for CN7c/MT6878 only, "
+                "and writes vendor_boot_b only."
             ),
             variable=self.confirm_var,
         ).pack(anchor="w")
         ttk.Label(
             safety,
             text=(
-                "Defaults sukses: HEAPBAIT_WRITE_IDLE_SEC=45, "
+                "Known-good defaults: HEAPBAIT_WRITE_IDLE_SEC=45, "
                 "HEAPBAIT_WRITE_TIMEOUT_SEC=900, HEAPBAIT_WRITE_PAD_LEN=0xBFF."
             ),
             foreground="#555555",
@@ -198,22 +198,22 @@ class Cn7cGui:
 
         actions = ttk.Frame(outer)
         actions.pack(fill="x", pady=(0, 8))
-        self.start_btn = ttk.Button(actions, text="Mulai Recovery", command=self._start)
+        self.start_btn = ttk.Button(actions, text="Start Recovery", command=self._start)
         self.start_btn.pack(side="left")
         self.stop_btn = ttk.Button(
             actions, text="Stop", command=self._stop, state="disabled"
         )
         self.stop_btn.pack(side="left", padx=(8, 0))
-        ttk.Button(actions, text="Bersihkan Log", command=self._clear_log).pack(
+        ttk.Button(actions, text="Clear Log", command=self._clear_log).pack(
             side="left", padx=(8, 0)
         )
-        ttk.Button(actions, text="Buka Folder Log", command=self._open_logs).pack(
+        ttk.Button(actions, text="Open Log Folder", command=self._open_logs).pack(
             side="left", padx=(8, 0)
         )
 
         self.progress = ttk.Progressbar(actions, mode="indeterminate", length=120)
         self.progress.pack(side="right", padx=(8, 0))
-        self.status_var = tk.StringVar(value="Siap.")
+        self.status_var = tk.StringVar(value="Ready.")
         self.status_label = ttk.Label(
             actions, textvariable=self.status_var, foreground="#374151"
         )
@@ -236,7 +236,7 @@ class Cn7cGui:
     # ------------------------------------------------------------- actions
     def _browse_da(self) -> None:
         path = filedialog.askopenfilename(
-            title="Pilih DA stock",
+            title="Select stock DA",
             filetypes=[("DA binary", "*.bin"), ("All files", "*.*")],
             initialdir=str(Path(self.da_var.get()).parent)
             if Path(self.da_var.get()).parent.is_dir()
@@ -247,7 +247,7 @@ class Cn7cGui:
 
     def _browse_img(self) -> None:
         path = filedialog.askopenfilename(
-            title="Pilih image vendor_boot_b",
+            title="Select vendor_boot_b image",
             filetypes=[("Image", "*.img"), ("All files", "*.*")],
             initialdir=str(Path(self.img_var.get()).parent)
             if Path(self.img_var.get()).parent.is_dir()
@@ -263,26 +263,26 @@ class Cn7cGui:
         da = Path(self.da_var.get()).expanduser()
         img = Path(self.img_var.get()).expanduser()
         if not RUNNER.is_file():
-            messagebox.showerror("Error", f"Runner tidak ditemukan:\n{RUNNER}")
+            messagebox.showerror("Error", f"Runner not found:\n{RUNNER}")
             return
         if not da.is_file():
-            messagebox.showerror("Error", f"DA tidak ditemukan:\n{da}")
+            messagebox.showerror("Error", f"DA not found:\n{da}")
             return
         if not img.is_file():
-            messagebox.showerror("Error", f"Image tidak ditemukan:\n{img}")
+            messagebox.showerror("Error", f"Image not found:\n{img}")
             return
         if not self.confirm_var.get():
             messagebox.showwarning(
-                "Konfirmasi",
-                "Centang konfirmasi dulu: hanya CN7c/MT6878 dan hanya vendor_boot_b.",
+                "Confirmation",
+                "Check the confirmation box first: CN7c/MT6878 only, vendor_boot_b only.",
             )
             return
         if not messagebox.askyesno(
-            "Mulai recovery?",
-            "GUI ini akan menjalankan alur T5 untuk menulis vendor_boot_b.\n\n"
-            "Jangan flash preloader/lk. Jangan hapus partisi NV.\n"
-            "Pastikan HP sudah di mode preloader (PID 2000).\n\n"
-            "Lanjut?",
+            "Start recovery?",
+            "This GUI will run the T5 flow to write vendor_boot_b.\n\n"
+            "Do not flash preloader/lk. Do not erase NV partitions.\n"
+            "Make sure the phone is in preloader mode (PID 2000).\n\n"
+            "Continue?",
         ):
             return
 
@@ -338,7 +338,7 @@ class Cn7cGui:
         self.running = True
         self.start_btn.configure(state="disabled")
         self.stop_btn.configure(state="normal")
-        self.status_var.set("Berjalan...")
+        self.status_var.set("Running...")
         self.status_label.configure(foreground="#1d4ed8")
         self.progress.start(12)
 
@@ -373,9 +373,9 @@ class Cn7cGui:
             self.start_btn.configure(state="normal")
             self.stop_btn.configure(state="disabled")
             self.progress.stop()
-            self.status_var.set("Gagal start.")
+            self.status_var.set("Failed to start.")
             self.status_label.configure(foreground="#b91c1c")
-            messagebox.showerror("Gagal start", str(exc))
+            messagebox.showerror("Start failed", str(exc))
             return
 
         self.reader_thread = threading.Thread(
@@ -397,8 +397,8 @@ class Cn7cGui:
         if not self.proc or self.proc.poll() is not None:
             return
         self.user_stopped = True
-        self._append("[GUI] Menghentikan proses...")
-        self.status_var.set("Menghentikan...")
+        self._append("[GUI] Stopping process...")
+        self.status_var.set("Stopping...")
         self.status_label.configure(foreground="#b45309")
         try:
             subprocess.run(
@@ -408,7 +408,7 @@ class Cn7cGui:
                 check=False,
             )
         except Exception as exc:  # noqa: BLE001
-            self._append(f"[GUI] taskkill gagal: {exc}")
+            self._append(f"[GUI] taskkill failed: {exc}")
 
     def _drain_events(self) -> None:
         if self.closing:
@@ -436,28 +436,28 @@ class Cn7cGui:
         has_fault = FAULT_HINT in text
 
         if self.user_stopped:
-            self.status_var.set("Dihentikan.")
+            self.status_var.set("Stopped.")
             self.status_label.configure(foreground="#b45309")
         elif wrote:
-            extra = " (DA fault setelah write, itu normal)" if has_fault else ""
-            self.status_var.set(f"SELESAI: write terkonfirmasi{extra}")
+            extra = " (DA fault after write is normal)" if has_fault else ""
+            self.status_var.set(f"DONE: write confirmed{extra}")
             self.status_label.configure(foreground="#15803d")
             messagebox.showinfo(
-                "Selesai",
-                "Write vendor_boot_b terkonfirmasi.\n\n"
-                "Kalau ada fault setelah '[Storage Write]', itu terjadi saat "
-                "teardown heap dan bukan berarti write gagal.",
+                "Done",
+                "vendor_boot_b write confirmed.\n\n"
+                "A fault after '[Storage Write]' happens during heap teardown "
+                "and does not mean the write failed.",
             )
         elif returncode == 0:
-            self.status_var.set("Selesai exit 0 - cek log.")
+            self.status_var.set("Finished exit 0 - check log.")
             self.status_label.configure(foreground="#15803d")
         else:
-            self.status_var.set(f"Selesai dengan error (exit {returncode}) - cek log.")
+            self.status_var.set(f"Finished with error (exit {returncode}) - check log.")
             self.status_label.configure(foreground="#b91c1c")
 
     def _clear_log(self) -> None:
         if self.running:
-            messagebox.showwarning("Log", "Stop dulu sebelum membersihkan log.")
+            messagebox.showwarning("Log", "Stop the current run before clearing the log.")
             return
         self.log.configure(state="normal")
         self.log.delete("1.0", "end")
@@ -477,10 +477,10 @@ class Cn7cGui:
             self.status_var.set("Antumbra: waiting for MTK device...")
             self.status_label.configure(foreground="#b45309")
         elif "Found MTK port" in line:
-            self.status_var.set("Device MTK terdeteksi. Memproses...")
+            self.status_var.set("MTK device detected. Processing...")
             self.status_label.configure(foreground="#1d4ed8")
         elif "inline flash" in line and "%" in line:
-            self.status_var.set("Menulis vendor_boot_b...")
+            self.status_var.set("Writing vendor_boot_b...")
             self.status_label.configure(foreground="#1d4ed8")
 
     def _open_logs(self) -> None:
@@ -493,8 +493,8 @@ class Cn7cGui:
     def _on_close(self) -> None:
         if self.running:
             if not messagebox.askyesno(
-                "Keluar",
-                "Proses masih berjalan. Hentikan proses dan keluar?",
+                "Exit",
+                "A process is still running. Stop it and exit?",
             ):
                 return
             self._stop()
@@ -504,7 +504,7 @@ class Cn7cGui:
 
 def main() -> int:
     if os.name != "nt":
-        print("GUI ini ditujukan untuk Windows (PowerShell + USB driver MTK).", file=sys.stderr)
+        print("This GUI targets Windows (PowerShell + MTK USB driver).", file=sys.stderr)
     root = tk.Tk()
     Cn7cGui(root)
     root.mainloop()
