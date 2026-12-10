@@ -109,6 +109,21 @@ class Cn7cGui:
             row=1, column=2, padx=(8, 0), pady=(6, 0)
         )
 
+        ttk.Label(paths, text="Target partition").grid(
+            row=2, column=0, sticky="w", padx=(0, 8), pady=(6, 0)
+        )
+        self.part_var = tk.StringVar(value="vendor_boot_b")
+        ttk.Combobox(
+            paths,
+            textvariable=self.part_var,
+            values=[
+                "vendor_boot_a", "vendor_boot_b",
+                "vbmeta_a", "vbmeta_system_a", "vbmeta_vendor_a",
+                "vbmeta_b", "vbmeta_system_b", "vbmeta_vendor_b",
+            ],
+            width=22,
+        ).grid(row=2, column=1, sticky="w", pady=(6, 0))
+
         ttk.Label(
             paths,
             text=(
@@ -116,7 +131,7 @@ class Cn7cGui:
                 "Default image = stock vendor_boot_b 64 MiB."
             ),
             foreground="#555555",
-        ).grid(row=2, column=0, columnspan=3, sticky="w", pady=(6, 0))
+        ).grid(row=3, column=0, columnspan=3, sticky="w", pady=(6, 0))
 
         opts = ttk.LabelFrame(outer, text="T5 Options", padding=10)
         opts.pack(fill="x", pady=(0, 8))
@@ -167,7 +182,7 @@ class Cn7cGui:
         for text, var in (
             ("ProbeMax", self.probe_max_var),
             ("ChainLoop", self.chain_loop_var),
-            ("ForceFlash (write vendor_boot_b)", self.force_flash_var),
+            ("ForceFlash (write target partition)", self.force_flash_var),
             ("NoXx (experimental)", self.no_xx_var),
             ("Ref", self.ref_var),
             ("Oracle", self.oracle_var),
@@ -183,7 +198,7 @@ class Cn7cGui:
             safety,
             text=(
                 "I understand this is experimental, for CN7c/MT6878 only, "
-                "and writes vendor_boot_b only."
+                "and writes only the selected target partition."
             ),
             variable=self.confirm_var,
         ).pack(anchor="w")
@@ -308,7 +323,8 @@ class Cn7cGui:
             args += ["-Nodes", self.nodes_var.get().strip()]
         if self.source_file_var.get().strip():
             args += ["-SourceFile", self.source_file_var.get().strip()]
-        args += ["-Da", str(da), "-Img", str(img)]
+        part = (self.part_var.get() or "vendor_boot_b").strip()
+        args += ["-Da", str(da), "-Img", str(img), "-Part", part]
 
         env = os.environ.copy()
         env["HEAPBAIT_WRITE_IDLE_SEC"] = "45"

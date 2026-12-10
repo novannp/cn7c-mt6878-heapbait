@@ -33,7 +33,8 @@ param(
   [switch]$AllowLongFname,
   [int]$MaxRuns = 1,
   [string]$Da = "",
-  [string]$Img = ""
+  [string]$Img = "",
+  [string]$Part = ""
 )
 
 $Hub = "C:\CN7c\mt6878-cn7c"
@@ -107,4 +108,5 @@ $runnerArgs = @{
 }
 if ($Da)  { $runnerArgs.Da = $Da }
 if ($Img) { $runnerArgs.Img = $Img }
+if ($Part) { $runnerArgs.Part = $Part }
 & $Runner @runnerArgs

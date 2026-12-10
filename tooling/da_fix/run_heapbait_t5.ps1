@@ -12,6 +12,17 @@ param(
   [string]$Auth = "",
   [string]$Da = "",
   [switch]$NoRamHeapfix,
+  # Partisi target; default slot B seperti sebelumnya. Pakai -Part vendor_boot_a
+  # untuk memulihkan slot A (mis. setelah vendor_boot_a ter-flash recovery yang
+  # bikin bootloop).
+  [ValidateSet("vendor_boot_a", "vendor_boot_b")]
+  [string]$Part = "vendor_boot_b",
+  # Probe sampai batas maksimum (tidak menyerah di probe pertama).
+  [switch]$ProbeMax,
+  # Ulangi chain node (multi-node) untuk memberi peluang lebih besar.
+  [switch]$ChainLoop,
+  # Paksa inline flash setelah HIT (pre_erase=NO + rampatch stub 0x4000C884).
+  [switch]$ForceFlash,
   [string]$Img = "C:\CN7c\UNTUK_TEKNISI\vendor_boot_STOCK_16.3.0.160SP03.img"
 )
 
@@ -163,7 +174,7 @@ function Show-T5Result {
         $saran = "Probe sukses, tapi DA crash setelahnya; cek fault di atas."
       }
     } elseif (-not $saran) {
-      $saran = "Lanjut WRITE-PARTITION vendor_boot_b, lalu verify SHA-256."
+      $saran = "Lanjut WRITE-PARTITION $Part, lalu verify SHA-256."
     }
   } elseif ($fault) {
     $status = "DA_CRASH"
@@ -299,9 +310,21 @@ $env:HEAPBAIT_FORCE = "1"
 $env:HEAPBAIT_SKIP_GPT = "1"
 # WRITE segera setelah SET-HOST HIT (sebelum teardown heap membunuh DA).
 $env:HEAPBAIT_FLASH_IMG = $Img
-$env:HEAPBAIT_FLASH_PART = "vendor_boot_b"
+$env:HEAPBAIT_FLASH_PART = $Part
 Remove-Item Env:HEAPBAIT_INLINE_FLASH_OK -ErrorAction SilentlyContinue
 if ($Ladder) { $env:HEAPBAIT_T5_LADDER = $Ladder }
+if ($ProbeMax) { $env:HEAPBAIT_T5_PROBE_MAX = '1' }
+if ($ChainLoop) { $env:HEAPBAIT_T5_CHAIN_LOOP = '1' }
+if ($ForceFlash) {
+  # Inline flash setelah HIT. repair_f_size dihitung dari ukuran image.
+  $env:HEAPBAIT_FLASH_FORCE = '1'
+  # DA2 stock memakai pointer source_file mentah setelah erase; erase menimpa
+  # buffer XML -> nama file jadi kosong. Lewati erase di jalur paksa ini.
+  $env:HEAPBAIT_PRE_ERASE = 'NO'
+  # Stub heap: patch RAM 0x4000C884 (cbz->b) sebelum teardown T5.
+  $env:HEAPBAIT_T5_RAMPATCH = '1'
+  Write-Host "ForceFlash: inline flash AKTIF; pre_erase=NO; rampatch 0x4000C884." -ForegroundColor Yellow
+}
 if ($NoRamHeapfix) {
   Remove-Item Env:HEAPBAIT_CN7C_HEAPFIX_RAM -ErrorAction SilentlyContinue
 } else {
@@ -364,14 +387,14 @@ if (Test-Path $DaLog) {
 Remove-Item ".antumbra_state" -Force -ErrorAction SilentlyContinue
 
 if ($CrashPreloader) {
-  Write-Host "HeapBait T5 (BROM) - target partisi vendor_boot_b" -ForegroundColor Cyan
+  Write-Host "HeapBait T5 (BROM) - target partisi $Part" -ForegroundColor Cyan
 } else {
-  Write-Host "HeapBait T5 (preloader) - target partisi vendor_boot_b" -ForegroundColor Cyan
+  Write-Host "HeapBait T5 (preloader) - target partisi $Part" -ForegroundColor Cyan
 }
 
 $antumbraArgs = @("-b", "serial")
 if ($CrashPreloader) { $antumbraArgs += @("-a", $Auth) }
-$antumbraArgs += @("download", "vendor_boot_b", $Img, "-d", $Da, "-v", "--usb-log")
+$antumbraArgs += @("download", $Part, $Img, "-d", $Da, "-v", "--usb-log")
 
 & $Exe @antumbraArgs *>&1 | Tee-Object $Log
 $exit = $LASTEXITCODE

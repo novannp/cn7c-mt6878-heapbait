@@ -11,6 +11,7 @@ use clap::Args;
 use clap_num::maybe_hex;
 use log::info;
 use penumbra::{Device, MtkPort, Storage};
+use penumbra::storage::{EmmcPartition, PartitionKind};
 
 use crate::cli::DeviceCommand;
 use crate::cli::common::{CONN_DA, CommandMetadata};
@@ -55,7 +56,11 @@ impl DeviceCommand for WriteOffArgs {
         let file = File::open(&self.input_file)?;
         let mut reader = BufReader::new(file);
 
-        let user_section = dev.get_storage().unwrap().get_user_part();
+        // DA stock CN7c tidak melaporkan storage; WRITE-FLASH tetap butuh section user.
+        let user_section = dev
+            .get_storage()
+            .map(|s| s.get_user_part())
+            .unwrap_or(PartitionKind::Emmc(EmmcPartition::User));
 
         let pb = AntumbraProgress::new(self.length);
 

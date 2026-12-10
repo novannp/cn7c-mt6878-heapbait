@@ -544,7 +544,14 @@ impl Xml {
 
         port.set_timeout(ack_timeout)?;
 
-        self.read_ack(port)?;
+        debug!("[CN7CDBG] DL size 0x{size:X} terkirim, tunggu ack size ({ack_timeout:?})");
+        match self.read_ack(port) {
+            Ok(()) => debug!("[CN7CDBG] DL ack size OK"),
+            Err(e) => {
+                debug!("[CN7CDBG] DL ack size GAGAL: {e:?}");
+                return Err(e);
+            }
+        }
 
         let packet_length: usize = get_tag_usize(resp, "arg/packet_length")?;
         debug!("packet_length parsed: 0x{:X} ({})", packet_length, packet_length);

@@ -3,7 +3,7 @@
     SPDX-FileCopyrightText: 2026 Shomy
 */
 
-use super::ArchAnalyzer;
+use super::{ArchAnalyzer, Insn, InsnKind, Insns};
 use crate::utils::analysis::Arch;
 
 pub struct Thumb2Analyzer {
@@ -349,6 +349,39 @@ impl<'a> Iterator for Thumb2InstrIter<'a> {
 }
 
 impl ArchAnalyzer for Thumb2Analyzer {
+    fn prev_bl_from_off(&self, offset: usize) -> Option<usize> {
+        (0..offset).step_by(2).rev().find(|&off| {
+            self.read_u16(off).is_some_and(|hw1| (hw1 & 0xF800) == 0xF000)
+                && self.read_u16(off + 2).is_some_and(|hw2| (hw2 & 0xC000) == 0xC000)
+        })
+    }
+
+    fn global(&self, offset: usize) -> Option<(u8, u64)> {
+        let hw1 = u32::from(self.read_u16(offset)?);
+        let pc = self.off_to_va(offset)?;
+
+        // MOVW Rd, #imm16
+        if (hw1 & 0xFBF0) == 0xF240 {
+            let hw2 = u32::from(self.read_u16(offset + 2)?);
+            if (hw2 & 0x8000) != 0 {
+                return None;
+            }
+            let rd = ((hw2 >> 8) & 0xF) as u8;
+            let imm = ((hw1 & 0xF) << 12) | (((hw1 >> 10) & 1) << 11) | (hw2 & 0x7FF);
+            return Some((rd, u64::from(imm)));
+        }
+
+        let instr = (hw1 << 16) | u32::from(self.read_u16(offset + 2)?);
+        self.decode_ldr_pc(instr, pc).map(|(rt, addr)| (rt, addr))
+    }
+
+    fn insn(&self, offset: usize) -> Option<Insn> {
+        self.decode_insn(offset)
+    }
+
+    fn insns(&self, range: std::ops::Range<usize>) -> Insns<'_> {
+        Insns::new(self, range)
+    }
     fn va_to_off(&self, va: u64) -> Option<usize> {
         let va_clean = va & !1;
         if va_clean < self.base_addr {
@@ -498,4 +531,46 @@ impl ArchAnalyzer for Thumb2Analyzer {
 
         None
     }
+}
+
+impl Thumb2Analyzer {
+    /// Decode minimal Thumb-2 (32-bit) untuk Insn: BL, LDR/STR [Rn,#imm].
+    fn decode_insn(&self, offset: usize) -> Option<Insn> {
+        let hw1 = u32::from(self.read_u16(offset)?);
+        let va = self.off_to_va(offset)?;
+        let hw2 = u32::from(self.read_u16(offset + 2)?);
+
+        let kind = if (hw1 & 0xF800) == 0xF000 && (hw2 & 0xC000) == 0xC000 {
+            InsnKind::Call(va.wrapping_add(4).wrapping_add(decode_thumb_bl(hw1, hw2)))
+        } else if (hw1 & 0xFFF0) == 0xF8D0 {
+            InsnKind::Load {
+                rt: (hw2 >> 12) as u8,
+                rn: (hw1 & 0xF) as u8,
+                imm: i64::from(hw2 & 0xFFF),
+            }
+        } else if (hw1 & 0xFFF0) == 0xF8C0 {
+            InsnKind::Store {
+                rt: (hw2 >> 12) as u8,
+                rn: (hw1 & 0xF) as u8,
+                imm: i64::from(hw2 & 0xFFF),
+            }
+        } else {
+            InsnKind::Other
+        };
+
+        Some(Insn { off: offset, va, len: 4, kind, rd: None })
+    }
+}
+
+fn decode_thumb_bl(hw1: u32, hw2: u32) -> u64 {
+    let s = (hw1 >> 10) & 1;
+    let j1 = (hw2 >> 13) & 1;
+    let j2 = (hw2 >> 11) & 1;
+    let i1 = !(j1 ^ s) & 1;
+    let i2 = !(j2 ^ s) & 1;
+
+    let imm = (s << 24) | (i1 << 23) | (i2 << 22) | ((hw1 & 0x3FF) << 12) | ((hw2 & 0x7FF) << 1);
+    let imm = if s == 1 { imm | 0xFE00_0000 } else { imm };
+
+    (imm as i32 as i64 * 2) as u64
 }

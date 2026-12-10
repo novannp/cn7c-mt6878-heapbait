@@ -12,7 +12,9 @@ param(
   [string]$Auth = "",
   [string]$Da = "C:\CN7c\firmware\SPFlash_CN7c-16.3.0.160SP03_OP005PF001M1\download_agent\DA_BR.bin",
   [switch]$NoRamHeapfix,
-  [string]$Img = "C:\CN7c\UNTUK_TEKNISI\vendor_boot_STOCK_16.3.0.160SP03.img"
+  [string]$Img = "C:\CN7c\UNTUK_TEKNISI\vendor_boot_STOCK_16.3.0.160SP03.img",
+  # Partisi target: vendor_boot_a/b untuk recovery, vbmeta*_a/b untuk restore vbmeta.
+  [string]$Part = "vendor_boot_b"
 )
 
 function Show-T5Result {
@@ -325,7 +327,7 @@ $env:HEAPBAIT_FORCE = "1"
 $env:HEAPBAIT_SKIP_GPT = "1"
 # WRITE segera setelah SET-HOST HIT (sebelum teardown heap membunuh DA).
 $env:HEAPBAIT_FLASH_IMG = $Img
-$env:HEAPBAIT_FLASH_PART = "vendor_boot_b"
+$env:HEAPBAIT_FLASH_PART = $Part
 Remove-Item Env:HEAPBAIT_INLINE_FLASH_OK,Env:HEAPBAIT_INLINE_FLASH_ATTEMPTED,Env:HEAPBAIT_CLI_DOWNLOAD_AFTER_INLINE,Env:HEAPBAIT_T5_HIT -ErrorAction SilentlyContinue
 Remove-Item Env:HEAPBAIT_CN7C_HEAPFIX_OK -ErrorAction SilentlyContinue
 if ($Ladder) { $env:HEAPBAIT_T5_LADDER = $Ladder }
@@ -389,14 +391,34 @@ if (Test-Path $DaLog) {
 Remove-Item ".antumbra_state" -Force -ErrorAction SilentlyContinue
 
 if ($CrashPreloader) {
-  Write-Host "HeapBait T5 (BROM) - target partisi vendor_boot_b" -ForegroundColor Cyan
+  Write-Host "HeapBait T5 (BROM) - target partisi $Part" -ForegroundColor Cyan
 } else {
-  Write-Host "HeapBait T5 (preloader) - target partisi vendor_boot_b" -ForegroundColor Cyan
+  Write-Host "HeapBait T5 (preloader) - target partisi $Part" -ForegroundColor Cyan
+}
+
+# Jangan biarkan antumbra masuk TUI hanya karena preloader belum muncul.
+# Tunggu PID 2000 dulu, baru buka port serial dan jalankan exploit.
+if (-not $CrashPreloader) {
+  Write-Host "Menunggu preloader (VID_0E8D PID_2000)..." -ForegroundColor Yellow
+  $deadline = (Get-Date).AddSeconds(180)
+  $pl = $null
+  while ((Get-Date) -lt $deadline) {
+    $pl = Get-PnpDevice -PresentOnly -ErrorAction SilentlyContinue |
+      Where-Object { $_.InstanceId -match 'VID_0E8D&PID_2000' } |
+      Select-Object -First 1
+    if ($pl) { break }
+    Start-Sleep -Milliseconds 250
+  }
+  if (-not $pl) {
+    Write-Host "Preloader tidak terdeteksi dalam 180 detik. Batal." -ForegroundColor Red
+    exit 1
+  }
+  Write-Host "Preloader terdeteksi: $($pl.InstanceId)" -ForegroundColor Green
 }
 
 $antumbraArgs = @("-b", "serial")
 if ($CrashPreloader) { $antumbraArgs += @("-a", $Auth) }
-$antumbraArgs += @("download", "vendor_boot_b", $Img, "-d", $Da, "-v", "--usb-log")
+$antumbraArgs += @("download", $Part, $Img, "-d", $Da, "-v", "--usb-log")
 
 & $Exe @antumbraArgs *>&1 | Tee-Object $Log
 $exit = $LASTEXITCODE

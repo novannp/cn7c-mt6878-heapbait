@@ -3,7 +3,7 @@
     SPDX-FileCopyrightText: 2025-2026 Shomy
 */
 
-use super::ArchAnalyzer;
+use super::{ArchAnalyzer, Insn, InsnKind, Insns};
 use crate::utils::analysis::Arch;
 
 pub struct ArmAnalyzer {
@@ -316,6 +316,46 @@ impl ArmAnalyzer {
 }
 
 impl ArchAnalyzer for ArmAnalyzer {
+    fn prev_bl_from_off(&self, offset: usize) -> Option<usize> {
+        (0..offset).step_by(4).rev().find(|&off| {
+            self.read_u32(off).is_some_and(|instr| {
+                (instr & 0x0F000000) == 0x0B000000 && self.decode_bl(instr, 0).is_some()
+            })
+        })
+    }
+
+    fn global(&self, offset: usize) -> Option<(u8, u64)> {
+        let instr = self.read_u32(offset)?;
+        let pc = self.off_to_va(offset)?;
+
+        // MOVW Rd, #imm16 (A32)
+        if (instr & 0x0FF00000) == 0x03000000 {
+            let rd = ((instr >> 12) & 0xF) as u8;
+            let imm = ((instr >> 4) & 0xF000) | (instr & 0xFFF);
+            return Some((rd, u64::from(imm)));
+        }
+
+        // LDR Rt, [PC, #imm] -> literal pool (pointer)
+        if (instr & 0x0F3F0000) == 0x051F0000 {
+            let rt = ((instr >> 12) & 0xF) as u8;
+            let imm = i64::from(instr & 0xFFF) * if (instr & 0x00800000) != 0 { -1 } else { 1 };
+            let addr = pc.wrapping_add(8).wrapping_add_signed(imm);
+            return self
+                .va_to_off(addr)
+                .and_then(|off| self.read_u32(off))
+                .map(|v| (rt, u64::from(v)));
+        }
+
+        None
+    }
+
+    fn insn(&self, offset: usize) -> Option<Insn> {
+        self.decode_insn(offset)
+    }
+
+    fn insns(&self, range: std::ops::Range<usize>) -> Insns<'_> {
+        Insns::new(self, range)
+    }
     fn va_to_off(&self, va: u64) -> Option<usize> {
         if va < self.base_addr {
             return None;
@@ -424,4 +464,49 @@ impl ArchAnalyzer for ArmAnalyzer {
 
         self.resolve_reg_recursive(start_off, end_limit, target_reg, 0)
     }
+}
+
+impl ArmAnalyzer {
+    /// Decode minimal ARM (A32) untuk Insn: BL/B/BLX, MOV imm, LDR/STR [Rn,#imm].
+    fn decode_insn(&self, offset: usize) -> Option<Insn> {
+        let instr = self.read_u32(offset)?;
+        let va = self.off_to_va(offset)?;
+
+        let kind = if (instr & 0x0F000000) == 0x0B000000 {
+            InsnKind::Call(va.wrapping_add(8).wrapping_add(decode_arm_imm24(instr)))
+        } else if (instr & 0x0F000000) == 0x0A000000 {
+            InsnKind::Branch(va.wrapping_add(8).wrapping_add(decode_arm_imm24(instr)))
+        } else if (instr & 0x0FFFFFF0) == 0x012FFF30 {
+            InsnKind::CallReg((instr & 0xF) as u8)
+        } else if (instr & 0x0FFFFFF0) == 0x012FFF10 {
+            InsnKind::BranchReg((instr & 0xF) as u8)
+        } else if (instr & 0x0FE00000) == 0x03A00000 {
+            let imm = instr & 0xFF;
+            let rot = ((instr >> 8) & 0xF) * 2;
+            InsnKind::MovImm {
+                rd: ((instr >> 12) & 0xF) as u8,
+                imm: u64::from(imm.rotate_right(rot)),
+            }
+        } else if (instr & 0x0F200000) == 0x05100000 || (instr & 0x0F200000) == 0x04100000 {
+            let rt = ((instr >> 12) & 0xF) as u8;
+            let rn = ((instr >> 16) & 0xF) as u8;
+            let imm = i64::from(instr & 0xFFF);
+            if (instr & 0x00100000) == 0 {
+                InsnKind::Load { rt, rn, imm }
+            } else {
+                InsnKind::Store { rt, rn, imm }
+            }
+        } else {
+            InsnKind::Other
+        };
+
+        Some(Insn { off: offset, va, len: 4, kind, rd: None })
+    }
+}
+
+fn decode_arm_imm24(instr: u32) -> u64 {
+    let imm = i64::from(instr & 0x00FF_FFFF);
+    let imm = if imm & 0x0080_0000 != 0 { imm - 0x0100_0000 } else { imm };
+
+    (imm * 4) as u64
 }

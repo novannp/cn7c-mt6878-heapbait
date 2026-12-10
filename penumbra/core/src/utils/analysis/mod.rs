@@ -11,6 +11,8 @@ pub mod aarch64;
 pub mod arm;
 pub mod thumb;
 
+use std::ops::Range;
+
 pub use aarch64::Aarch64Analyzer;
 pub use arm::ArmAnalyzer;
 use enum_dispatch::enum_dispatch;
@@ -26,6 +28,93 @@ pub enum Arch {
 impl Arch {
     pub const fn is_arm64(self) -> bool {
         matches!(self, Self::Aarch64)
+    }
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum InsnKind {
+    Call(u64),
+    Branch(u64),
+    CallReg(u8),
+    BranchReg(u8),
+    MovImm { rd: u8, imm: u64 },
+    Load { rt: u8, rn: u8, imm: i64 },
+    Literal { rt: u8, addr: u64 },
+    Store { rt: u8, rn: u8, imm: i64 },
+    Other,
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub struct Insn {
+    pub off: usize,
+    pub va: u64,
+    pub len: usize,
+    pub kind: InsnKind,
+    pub rd: Option<u8>,
+}
+
+impl Insn {
+    pub const fn call_target(&self) -> Option<u64> {
+        match self.kind {
+            InsnKind::Call(target) => Some(target),
+            _ => None,
+        }
+    }
+
+    pub const fn branch_target(&self) -> Option<u64> {
+        match self.kind {
+            InsnKind::Branch(target) => Some(target),
+            _ => None,
+        }
+    }
+
+    pub const fn store(&self) -> Option<(u8, u8, i64)> {
+        match self.kind {
+            InsnKind::Store { rt, rn, imm } => Some((rt, rn, imm)),
+            _ => None,
+        }
+    }
+
+    pub fn writes(&self, reg: u8) -> bool {
+        self.rd == Some(reg)
+    }
+}
+
+#[derive(Clone)]
+pub struct Insns<'a> {
+    analyzer: &'a dyn ArchAnalyzer,
+    off: usize,
+    end: usize,
+}
+
+impl<'a> Insns<'a> {
+    pub fn new(analyzer: &'a dyn ArchAnalyzer, range: Range<usize>) -> Self {
+        Self { analyzer, off: range.start, end: range.end }
+    }
+
+    pub fn calls(self) -> impl Iterator<Item = u64> + 'a {
+        self.filter_map(|insn| insn.call_target())
+    }
+
+    pub fn globals(self) -> impl Iterator<Item = u64> + 'a {
+        let analyzer = self.analyzer;
+
+        self.filter_map(move |insn| analyzer.global(insn.off).map(|(_, addr)| addr))
+    }
+}
+
+impl Iterator for Insns<'_> {
+    type Item = Insn;
+
+    fn next(&mut self) -> Option<Self::Item> {
+        if self.off >= self.end {
+            return None;
+        }
+
+        let insn = self.analyzer.insn(self.off)?;
+        self.off += insn.len;
+
+        Some(insn)
     }
 }
 
@@ -86,6 +175,33 @@ pub trait ArchAnalyzer {
     /// Finds the value of a register at a given offset, looking back a certain number of
     /// instructions.
     fn reg_value(&self, offset: usize, reg: u8, lookback: usize) -> Option<u64>;
+
+    /// Finds the first bl instruction before offset
+    fn prev_bl_from_off(&self, offset: usize) -> Option<usize>;
+
+    /// Returns the value of a register of an instruction, after following back the changes
+    fn reg_at(&self, insn: &Insn, reg: u8) -> Option<u64> {
+        const LOOKBACK: usize = 64;
+
+        let start =
+            self.fn_from_off(insn.off).unwrap_or_else(|| insn.off.saturating_sub(LOOKBACK * 4));
+
+        self.reg_value(insn.off, reg, (insn.off - start) / 4 + 1)
+    }
+
+    /// Returns the register and the global's address, at offset.
+    fn global(&self, offset: usize) -> Option<(u8, u64)>;
+
+    /// Decodes the instruction at offset
+    fn insn(&self, offset: usize) -> Option<Insn>;
+
+    /// Iterator of instructions
+    fn insns(&self, range: Range<usize>) -> Insns<'_>;
+
+    /// Iterator of instructions from a offset
+    fn insns_from(&self, offset: usize) -> Insns<'_> {
+        self.insns(offset..self.len())
+    }
 
     /// Returns the file offset target of a BL instruction.
     fn bl_target_off(&self, offset: usize) -> Option<usize> {
